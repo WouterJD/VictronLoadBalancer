@@ -121,7 +121,9 @@
             "d4817794d1517034",
             "7a226d56b3c6b137",
             "60a31a50a2c1d532",
-            "ac368e7df1c07d42"
+            "ac368e7df1c07d42",
+            "65e4c3424f7129a8",
+            "6348351d52e68119"
         ],
         "x": 14,
         "y": 19,
@@ -617,7 +619,7 @@
         "z": "8deee5e1d7239e8f",
         "g": "f8df38681ca0647e",
         "name": "NOT null",
-        "func": "if (msg.payload == null) { msg.payload=0 };\nreturn msg;",
+        "func": "if (msg.payload === null) { msg.payload=0 };\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -1082,7 +1084,7 @@
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
-        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('EVchargetMode', undefined)",
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('EVchargerMode', undefined)",
         "finalize": "",
         "libs": [],
         "x": 410,
@@ -1411,11 +1413,11 @@
         "z": "8deee5e1d7239e8f",
         "g": "3c91c6bc96f75c08",
         "name": "flow",
-        "func": "flow.set('ChargeNow', 1 - flow.get('ChargeNow'));\n\nif (flow.get('ChargeNow') && flow.get('EVcharger_Status') == 0) {\n    node.warn('ChargeNow kan niet; EV is disconnected');\n    flow.set('ChargeNow', 0);\n}\nmsg = {};\nmsg.topic = 'ChargeNow'\nmsg.payload = flow.get('ChargeNow');\nreturn msg;",
+        "func": "flow.set('ChargeNow', 1 - flow.get('ChargeNow'));\n\nif (flow.get('ChargeNow') === 1 && flow.get('EVcharger_Status') === 0) {\n    node.warn('ChargeNow kan niet; EV is disconnected');\n    flow.set('ChargeNow', 0);\n}\nmsg = {};\nmsg.topic = 'ChargeNow'\nmsg.payload = flow.get('ChargeNow');\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
-        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('ChargeNow', 0)",
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('ChargeNow', 0);",
         "finalize": "",
         "libs": [],
         "x": 310,
@@ -1792,7 +1794,7 @@
         "z": "8deee5e1d7239e8f",
         "g": "7da0da7cc695c9ac",
         "name": "Not charging",
-        "func": "const EVcharger_Status_Charging          = 2\nconst EVcharger_Status_Charged           = 3\nconst EVcharger_Status_StartCharging     = 21       // Charging starts, after that 2\n\n\n// When fully charged, EVcharger_ChargeCurrent event is not provided!\n// To circumvent other situations, return 0 when not charging\nif (msg.payload == EVcharger_Status_Charging || msg.payload == EVcharger_Status_StartCharging) {\n    msg = null\n} else {\n    msg.payload = 0;\n}\nreturn msg;",
+        "func": "const EVcharger_Status_Charging          = 2\nconst EVcharger_Status_Charged           = 3\nconst EVcharger_Status_StartCharging     = 21       // Charging starts, after that 2\n\n\n// When fully charged, EVcharger_ChargeCurrent event is not provided!\n// To circumvent other situations, return 0 when not charging\nif (msg.payload === EVcharger_Status_Charging || msg.payload === EVcharger_Status_StartCharging) {\n    msg = null\n} else {\n    msg.payload = 0;\n}\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -2617,7 +2619,7 @@
         "z": "8deee5e1d7239e8f",
         "g": "3c91c6bc96f75c08",
         "name": "R1_ChargeNow check",
-        "func": "if (msg.payload != flow.get('ChargeNow')) {\n    node.warn ('R1_ChargeNow incorrect, set to correct value');\n    msg.payload = flow.get('ChargeNow');\n} else {\n    msg = null;\n}\nreturn msg;",
+        "func": "if (msg.payload !== flow.get('ChargeNow')) {\n    node.warn ('R1_ChargeNow incorrect, set to correct value');\n    // node.warn (msg.payload);\n    // node.warn (flow.get('ChargeNow'));\n    msg.payload = flow.get('ChargeNow');\n} else {\n    msg = null;\n}\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -2638,7 +2640,7 @@
         "z": "8deee5e1d7239e8f",
         "g": "3c91c6bc96f75c08",
         "name": "R2_ChargeFast check",
-        "func": "if (msg.payload != flow.get('ChargeFast')) {\n    node.warn ('R2_ChargeFast incorrect, set to correct value');\n    msg.payload = flow.get('ChargeFast');\n} else {\n    msg = null;\n}\nreturn msg;",
+        "func": "if (msg.payload !== flow.get('ChargeFast')) {\n    node.warn ('R2_ChargeFast incorrect, set to correct value');\n    msg.payload = flow.get('ChargeFast');\n} else {\n    msg = null;\n}\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -2671,7 +2673,7 @@
             "type": "float",
             "name": "Pulse meter aggregate"
         },
-        "name": "D1_ChargeNow",
+        "name": "DI1_ChargeNow",
         "onlyChanges": true,
         "roundValues": "no",
         "rateLimit": 0,
@@ -2685,7 +2687,7 @@
         "y": 160,
         "wires": [
             [
-                "067dbf4b3675a8a8"
+                "65e4c3424f7129a8"
             ]
         ]
     },
@@ -2721,7 +2723,7 @@
         "y": 360,
         "wires": [
             [
-                "abf0012fbb4ebf3d"
+                "6348351d52e68119"
             ]
         ]
     },
@@ -2819,6 +2821,48 @@
         "x": 820,
         "y": 260,
         "wires": []
+    },
+    {
+        "id": "65e4c3424f7129a8",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "SkipFirst",
+        "func": "// A digital input always starts with an initial message\n// As if the button is pressed.\n// Therefore ignore the first message\n\nif (context.get('First') ===  true) {\n    msg = null;\n    context.set('First', false);\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\ncontext.set('First', true);",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 160,
+        "wires": [
+            [
+                "067dbf4b3675a8a8"
+            ]
+        ]
+    },
+    {
+        "id": "6348351d52e68119",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "SkipFirst",
+        "func": "// A digital input always starts with an initial message\n// As if the button is pressed.\n// Therefore ignore the first message\n\nif (context.get('First') ===  true) {\n    msg = null;\n    context.set('First', false);\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\ncontext.set('First', true);",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 360,
+        "wires": [
+            [
+                "abf0012fbb4ebf3d"
+            ]
+        ]
     },
     {
         "id": "8b7adb3c800bb4fb",
@@ -2945,7 +2989,7 @@
         }
     },
     {
-        "id": "e8743d111b519e7c",
+        "id": "2bd79e313db8ab81",
         "type": "global-config",
         "env": [],
         "modules": {
