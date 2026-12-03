@@ -1,1 +1,2956 @@
-[{"id":"8deee5e1d7239e8f","type":"tab","label":"EV Load Balancer","disabled":false,"info":"","env":[]},{"id":"f8df38681ca0647e","type":"group","z":"8deee5e1d7239e8f","name":"Dashboard","style":{"label":true},"nodes":["6b9c5737c6920b46","5db3694cbc92ae8c","08b7d9e157febd5a","c4c6ff8db2b9a630","23e4a87ac32abf76","c663b01b178f888f","5e6395d2dcde7f36","153004343e89a445","7dd27ed899751d2e","ff15dab6fad20f51","87af14596757ad35","5e613957b8b98df6","1cd9d445c49d0c13","01b8fd118621525e","bf5a481007b73bc0","b87d822e91a95774","bda49c13243c5a37","373a71173655e6b3","db0f6c0c67620417","6537ee0eafe622e5","0723d7112f1a8d16","c74c67fa8363ee16","e6066927d8f2f794","653c8a93a906c16c","bb3a30989f970c7b","3be445b8e64fee92","17e196593773008e","ff866ead9f63bfc8","c4872817a0e7db36","9717e8e282e427b0","1f2003f56e1733ae"],"x":14,"y":536.5,"w":1692,"h":724.5},{"id":"7da0da7cc695c9ac","type":"group","z":"8deee5e1d7239e8f","name":"EV Load Balancer","style":{"label":true},"nodes":["78dc222398066ccc","84987e892c593d6a","c1e0eb49f04fe91e","72f58027d0297e55","a9048c2a18681edf","35a9be14f8e9972e","b7bd1526ea58eeec","4d7ac71de0e07f5c","b18c1791c04f37f8","69a4b78e851279cd","94b97f4df09603df","b0d1bd88c2d09b8d","45b2fc10067f501d","1711804fa28abbf4","656a2b6277c750ce","809dd00a76b0af77","24f1170174f1d348","ef327f399e183450","06ca97892366c686","a1f0d20db98a8abf"],"x":8,"y":1279,"w":1704,"h":562},{"id":"3c91c6bc96f75c08","type":"group","z":"8deee5e1d7239e8f","name":"Control panel","style":{"stroke":"#0070c0","label":true,"color":"#0070c0"},"nodes":["63b02610866ce610","516b594a67da9985","785aad5730b084c2","5b822c04151bc837","067dbf4b3675a8a8","d35b0c7da5892c98","cbddfaeccf438a09","2761621a1d081eb5","11ed0151eca6274e","abf0012fbb4ebf3d","aeb06575af91fa07","fee58aa4f8d0d4e8","4a0222071790e6cc","ace1e6d533abbd7e","c045ba8bba68512f","5ede97be17690a08","643caa9fc2d4d152","ee192613a25845d4","e8fa068459bc183a","d4817794d1517034","7a226d56b3c6b137","60a31a50a2c1d532","ac368e7df1c07d42"],"x":14,"y":19,"w":1052,"h":442},{"id":"809dd00a76b0af77","type":"group","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"PV and Home devices","style":{"stroke":"#9363b7","fill":"#dbcbe7","label":true,"fill-opacity":"0.41","color":"#6f2fa0"},"nodes":["854cd9d0cd5f2d26","24eb05d08b5ff192"],"x":34,"y":1359,"w":212,"h":142},{"id":"ef327f399e183450","type":"group","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"EV charger controls","style":{"label":true},"nodes":["a7b15e4746b8e465","14a80167093bc345","d672bd743fbbdf38","56c0d9580d072b62","e3cfb180a0055dfb"],"x":1414,"y":1459,"w":272,"h":322},{"id":"06ca97892366c686","type":"group","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"Last commands to EV charger","style":{"label":true},"nodes":["905f9b62951fd015","ee970a87c6597dd7","317b70294aa357f5","e8a2e317f6044dd5"],"x":1154,"y":1459,"w":212,"h":262},{"id":"a1f0d20db98a8abf","type":"group","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"Load balancer Brain","style":{"label":true},"nodes":["a8a5cddd594ca72d","e1c24af471a79829"],"x":574,"y":1459,"w":492,"h":177},{"id":"854cd9d0cd5f2d26","type":"victron-input-acload","z":"8deee5e1d7239e8f","g":"809dd00a76b0af77","outputs":1,"service":"com.victronenergy.acload/32","path":"/Ac/L1/Current","serviceObj":{"service":"com.victronenergy.acload/32","name":"ET112|Huis","communityTag":"acload"},"pathObj":{"path":"/Ac/L1/Current","type":"float","name":"L1 Current (A)"},"name":"HomeCurrent r1","onlyChanges":false,"roundValues":"1","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":140,"y":1460,"wires":[["656a2b6277c750ce"]]},{"id":"0723d7112f1a8d16","type":"victron-input-evcharger","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","outputs":1,"service":"com.victronenergy.evcharger/40","path":"/Current","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/Current","type":"float","name":"Charge current (A)"},"name":"EVcharger_ChargeCurrent r1","onlyChanges":false,"roundValues":"1","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":160,"y":1040,"wires":[["1f2003f56e1733ae"]]},{"id":"78dc222398066ccc","type":"victron-input-vebus","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","outputs":1,"service":"com.victronenergy.vebus/276","path":"/Ac/ActiveIn/CurrentLimit","serviceObj":{"service":"com.victronenergy.vebus/276","name":"MultiPlus-II 48/5000/70-50","communityTag":"vebus"},"pathObj":{"path":"/Ac/ActiveIn/CurrentLimit","type":"float","name":"Active input current limit (A)","mode":"both"},"name":"MaxGridCurrent r0","onlyChanges":false,"roundValues":"0","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":150,"y":1320,"wires":[["84987e892c593d6a"]]},{"id":"24eb05d08b5ff192","type":"victron-input-pvinverter","z":"8deee5e1d7239e8f","g":"809dd00a76b0af77","outputs":1,"service":"com.victronenergy.pvinverter/20","path":"/Ac/L1/Current","serviceObj":{"service":"com.victronenergy.pvinverter/20","name":"SolarEdge  SE5000H-RWBMNBF54","communityTag":"pvinverter"},"pathObj":{"path":"/Ac/L1/Current","type":"float","name":"L1 Current (A)"},"name":"PV_Current r1","onlyChanges":false,"roundValues":"1","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":130,"y":1400,"wires":[["1711804fa28abbf4"]]},{"id":"a8a5cddd594ca72d","type":"join","z":"8deee5e1d7239e8f","g":"a1f0d20db98a8abf","name":"Join AC stromen","mode":"custom","build":"object","property":"","propertyType":"full","key":"topic","joiner":"\\n","joinerType":"str","useparts":false,"accumulate":true,"timeout":"","count":"3","reduceRight":false,"reduceExp":"","reduceInit":"","reduceInitType":"","reduceFixup":"","x":690,"y":1500,"wires":[["e1c24af471a79829"]]},{"id":"08b7d9e157febd5a","type":"ui-gauge","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"EVcharger_MaxChargeCurrent","group":"8b7adb3c800bb4fb","order":11,"value":"payload","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"needle","title":"max EV laadstroom","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"Ampere","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#e5484d","text":"","textType":"value"},{"from":"6","color":"#f5a623","text":"","textType":"value"},{"from":"16","color":"#35b86b","text":"","textType":"value"}],"min":0,"max":"40","sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":1490,"y":1100,"wires":[[]]},{"id":"6b9c5737c6920b46","type":"ui-gauge","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"PV_Current","group":"8b7adb3c800bb4fb","order":9,"value":"payload","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"needle","title":"Opgewekte zonne-energie","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"A","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#2585d8","text":"","textType":"label"},{"from":"10","color":"#36b9e9","text":"","textType":"label"},{"from":"15","color":"#35b86b","text":"","textType":"label"}],"min":0,"max":"20","sizeThickness":"16","sizeGap":"4","sizeKeyThickness":"8","styleRounded":true,"styleGlow":false,"className":"","x":1430,"y":1140,"wires":[[]]},{"id":"5db3694cbc92ae8c","type":"ui-gauge","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"HomeCurrent","group":"8b7adb3c800bb4fb","order":10,"value":"payload","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"needle","title":"Gebruikte stroom in huis","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"A","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#35b86b","text":"","textType":"label"},{"from":"16","color":"#f5a623","text":"","textType":"label"},{"from":"32","color":"#e5484d","text":"","textType":"label"}],"min":0,"max":"40","sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":1440,"y":1180,"wires":[[]]},{"id":"d672bd743fbbdf38","type":"victron-output-evcharger","z":"8deee5e1d7239e8f","g":"ef327f399e183450","outputs":0,"service":"com.victronenergy.evcharger/40","path":"/MaxCurrent","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/MaxCurrent","type":"float","name":"Maximum charge current (A)","mode":"both"},"name":"EVchargerMaxCurrent","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1Operator":">","condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","condition2Enabled":false,"condition2Service":"","condition2Path":"","condition2Operator":">","logicOperator":"AND","outputTrue":"true","outputFalse":"false","outputOnChange":false,"debounce":2000,"x":1540,"y":1620,"wires":[]},{"id":"84987e892c593d6a","type":"function","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"topic","func":"msg.topic = \"MaxGridCurrent\";\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":410,"y":1320,"wires":[["a8a5cddd594ca72d","5e613957b8b98df6"]]},{"id":"db0f6c0c67620417","type":"function","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"NOT null","func":"if (msg.payload == null) { msg.payload=0 };\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":920,"y":1140,"wires":[["6b9c5737c6920b46","ff866ead9f63bfc8"]]},{"id":"c4c6ff8db2b9a630","type":"ui-gauge","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"EVcharger_ChargeCurrent","group":"8b7adb3c800bb4fb","order":12,"value":"payload","valueType":"msg","width":"3","height":"3","gtype":"gauge-half","gstyle":"needle","title":"EV laadstroom","alwaysShowTitle":false,"floatingTitlePosition":"top-left","units":"Ampere","icon":"","prefix":"","suffix":"","segments":[{"from":"0","color":"#e5484d","text":"","textType":"value"},{"from":"6","color":"#f5a623","text":"","textType":"value"},{"from":"16","color":"#35b86b","text":"","textType":"value"}],"min":0,"max":"40","sizeThickness":16,"sizeGap":4,"sizeKeyThickness":8,"styleRounded":true,"styleGlow":false,"className":"","x":1480,"y":1040,"wires":[[]]},{"id":"23e4a87ac32abf76","type":"ui-chart","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","group":"ae7759dbca1afb3a","name":"EnergyGraph","label":"","order":1,"chartType":"line","category":"topic","categoryType":"msg","xAxisLabel":"","xAxisProperty":"","xAxisPropertyType":"timestamp","xAxisType":"time","xAxisFormat":"","xAxisFormatType":"auto","xmin":"","xmax":"","yAxisLabel":"Ampère (A)","yAxisProperty":"payload","yAxisPropertyType":"msg","ymin":"0","ymax":"40","bins":10,"action":"append","stackSeries":false,"pointShape":"circle","pointRadius":4,"showLegend":true,"removeOlder":"1","removeOlderUnit":"3600","removeOlderPoints":"","colors":["#35b86b","#f5a623","#36b9e9","#a78bfa","#000001","#000001","#000001","#000001","#000001"],"textColor":["#666666"],"textColorDefault":true,"gridColor":["#e5e5e5"],"gridColorDefault":true,"width":"12","height":"5","className":"","interpolation":"linear","x":1430,"y":1220,"wires":[[]]},{"id":"a7b15e4746b8e465","type":"victron-output-evcharger","z":"8deee5e1d7239e8f","g":"ef327f399e183450","outputs":0,"service":"com.victronenergy.evcharger/40","path":"/Mode","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/Mode","type":"enum","name":"Mode","enum":{"0":"Manual","1":"Auto","2":"Schedule"},"mode":"both"},"name":"EVcharger_Mode","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1Operator":">","condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","condition2Enabled":false,"condition2Service":"","condition2Path":"","condition2Operator":">","logicOperator":"AND","outputTrue":"true","outputFalse":"false","outputOnChange":false,"debounce":2000,"x":1530,"y":1500,"wires":[]},{"id":"14a80167093bc345","type":"victron-output-evcharger","z":"8deee5e1d7239e8f","g":"ef327f399e183450","outputs":0,"service":"com.victronenergy.evcharger/40","path":"/StartStop","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/StartStop","type":"enum","name":"Start/stop charging (manual mode)","enum":{"0":"Stop","1":"Start"},"mode":"both"},"name":"EVcharger_StartStop","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1Operator":">","condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","condition2Enabled":false,"condition2Service":"","condition2Path":"","condition2Operator":">","logicOperator":"AND","outputTrue":"true","outputFalse":"false","outputOnChange":false,"debounce":2000,"x":1540,"y":1560,"wires":[]},{"id":"e6066927d8f2f794","type":"victron-input-evcharger","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","outputs":1,"service":"com.victronenergy.evcharger/40","path":"/Mode","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/Mode","type":"enum","name":"Mode","enum":{"0":"Manual","1":"Auto","2":"Schedule"},"mode":"both"},"name":"EVcharger_Mode ch","onlyChanges":true,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":130,"y":820,"wires":[["5e6395d2dcde7f36"]]},{"id":"653c8a93a906c16c","type":"victron-input-evcharger","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","outputs":1,"service":"com.victronenergy.evcharger/40","path":"/StartStop","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/StartStop","type":"enum","name":"Start/stop charging (manual mode)","enum":{"0":"Stop","1":"Start"},"mode":"both"},"name":"EVcharger_StartStop ch","onlyChanges":true,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":150,"y":880,"wires":[["c663b01b178f888f"]]},{"id":"c74c67fa8363ee16","type":"victron-input-evcharger","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","outputs":1,"service":"com.victronenergy.evcharger/40","path":"/Ac/L1/Power","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/Ac/L1/Power","type":"float","name":"L1 Power (W)"},"name":"EVchargerPower r0,ch","onlyChanges":true,"roundValues":"0","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":140,"y":940,"wires":[["87af14596757ad35"]]},{"id":"e1c24af471a79829","type":"function","z":"8deee5e1d7239e8f","g":"a1f0d20db98a8abf","name":"EVcharger_MaxChargeCurrent ............................................","func":"OngedeclareerdeVariabeleGeeftGeenFout = 123;                // eslint-disable-line no-undef\n//------------------------------------------------------------------------------\nconst p = msg.payload;\nconst HomeCurrent    = Number(p.HomeCurrent.payload);\nconst PV_Current     = Number(p.PV_Current.payload);\nlet   MaxGridCurrent = Number(p.MaxGridCurrent.payload);\n\nif (false) {\n    MaxGridCurrent = 14;    // Then we can test with the water cooker\n                            // Mind: a lower value will disable charging!\n}\n\n// -----------------------------------------------------------------------------\n// This is the base calculation for New_MaxChargeCurrent\n// -----------------------------------------------------------------------------\nlet AvailableForCharging = MaxGridCurrent + PV_Current - HomeCurrent - 1;\nAvailableForCharging = Math.round(AvailableForCharging); // Whole Amperes\n\n// Let's start with this value.\nlet New_MaxChargeCurrent = AvailableForCharging;\n\n//------------------------------------------------------------------------------\n// Now process the known maximum value\n//------------------------------------------------------------------------------\nconst MaxChargeCurrent_NoAction = -1;\nconst MaxChargeCurrent_Stop     =  0;   // Stop the EV-charger\nconst MaxChargeCurrent_Planned  =  1;   // Change EV-charger to planned\nconst MaxChargeCurrent_Now      =  2;   // Change EV-charger to manual\n\nconst MaxChargeCurrent_Min      =  6;\nlet   MaxChargeCurrent_Max      = 20;   // We usually charge with 20A (less losses)\nconst MaxChargeCurrent_Delta    =  3;   // Hysteresis\n\n//------------------------------------------------------------------------------\nconst debug  = true;    // Status changes, moderate output\nconst debugV = false;   // Verbose debugging\nif (debugV) node.warn('optimize MaxChargeCurrent input=' + New_MaxChargeCurrent);\n\n//------------------------------------------------------------------------------\n// External switches to modify behaviour\n// - LoadBalancing: disable load balancing, which is handy when programming the\n//                  charger avoiding contradicting settings.\n// - ChargeNow:     implies Manual/Started\n// - ChargeFast:    load with (maximally) 32A\n//------------------------------------------------------------------------------\nconst LoadBalancing = flow.get('LoadBalancing');\nconst ChargeNow     = flow.get('ChargeNow');\nconst ChargeFast    = flow.get('ChargeFast');\n\nif (ChargeFast) { MaxChargeCurrent_Max = 32 }  // Bij ChargeFast met 32A\nNew_MaxChargeCurrent = Math.min(New_MaxChargeCurrent, MaxChargeCurrent_Max);\n\n//------------------------------------------------------------------------------\n// Victron constants\n//------------------------------------------------------------------------------\n/* eslint-disable no-unused-vars */\nconst EVcharger_Mode_Manual              = 0;\nconst EVcharger_Mode_Automatic           = 1;\nconst EVcharger_Mode_Planned             = 2;\n\nconst EVcharger_StartStop_Stopped        = 0;\nconst EVcharger_StartStop_Started        = 1;\n\nconst EVcharger_Status_Disconnected      = 0;\nconst EVcharger_Status_Connected         = 1;\nconst EVcharger_Status_Charging          = 2;\nconst EVcharger_Status_Charged           = 3;\nconst EVcharger_Status_WaitingForSun     = 4;\nconst EVcharger_Status_WaitingForRFID    = 5;\nconst EVcharger_Status_WaitingForStart   = 6;       // Planned, outside schedule\n                                                    // Manual, stopped\nconst EVcharger_Status_LowSOC            = 7;\nconst EVcharger_Status_ChargingLimit     = 20;\nconst EVcharger_Status_StartCharging     = 21;      // Charging starts, then 2\nconst EVcharger_Status_StopCharging      = 24;\n/* eslint-enable no-unused-vars */\n//------------------------------------------------------------------------------\n// The desired charging current is known now\n// Now decide what command must be givem based upon current EV status\n//------------------------------------------------------------------------------\nconst EVcharger_Mode              = flow.get('EVcharger_Mode');\nconst EVcharger_StartStop         = flow.get('EVcharger_StartStop');\nconst EVcharger_Status            = flow.get('EVcharger_Status');\nconst EVcharger_ChargeCurrent     = flow.get('EVcharger_ChargeCurrent');                 // eslint-disable-line no-unused-vars\nconst EVcharger_MaxChargeCurrent  = flow.get('EVcharger_MaxChargeCurrent');\n\n// -----------------------------------------------------------------------------\n// If the car is NOT charging, New_MaxChargeCurrent can be set to max.\n// -----------------------------------------------------------------------------\nif (EVcharger_Status === undefined) {\n    if (debugV) node.warn('No check possible --> Use MaxChargeCurrent.');\n}\nelse if (EVcharger_Status === EVcharger_Status_StartCharging || EVcharger_Status === EVcharger_Status_Charging) {\n    if (debugV) node.warn('Car is charging --> Use MaxChargeCurrent!');\n}\nelse {\n    if (debugV) node.warn('Car is not charging --> 32A');\n    New_MaxChargeCurrent = MaxChargeCurrent_Max;\n}\n\n// -----------------------------------------------------------------------------\n// Wait until EVcharger variables are set again.\n// Some variables are set to undefined even when we do not modify, so don't \n//      change the input to \"change only\"!\n// -----------------------------------------------------------------------------\nif (EVcharger_Status === undefined) {\n    if (debugV) node.warn('EVcharger_Status is unknown');\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\nelse if (EVcharger_Mode === undefined) {\n    if (debugV) node.warn('EVcharger_Mode is unknown');\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\nelse if (EVcharger_StartStop === undefined) {\n    if (debugV) node.warn('EVcharger_StartStop is unknown');\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\nelse if (EVcharger_MaxChargeCurrent === undefined) {\n    if (debugV) node.warn('EVcharger_MaxChargeCurrent is unknown');\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\n\n// -----------------------------------------------------------------------------\n// If context variables not yet set, initialize.\n// -----------------------------------------------------------------------------\nelse if (context.get('EVcharger_Mode') === undefined) {\n    // Let's assume during start-up, the actual status is correct\n    // This avoids that, during start-up, the charger us stopped and immediatly\n    // started again.\n\n    if (false) {\n        if (debug) node.warn('Initialise with stop');\n        New_MaxChargeCurrent = MaxChargeCurrent_Stop;\n    } else {\n        if (debug) node.warn('Initialise with actual values');\n        context.set('EVcharger_Mode',               EVcharger_Mode);\n        context.set('EVcharger_StartStop',          EVcharger_StartStop);\n        context.set('EVcharger_MaxChargeCurrent',   EVcharger_MaxChargeCurrent);\n        New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n    }\n}\n// -----------------------------------------------------------------------------\n// Check if LoadBalancing is changed / is disabled\n// -----------------------------------------------------------------------------\nelse if (LoadBalancing !== context.get('LoadBalancing') ) {\n    if (!LoadBalancing) {\n        if (debug) node.warn('LoadBalancing is stopped (0)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Stop;\n    } else {\n        if (debug) node.warn('LoadBalancing is resumed');\n    }\n    context.set('LoadBalancing', LoadBalancing);\n}\nelse if (!LoadBalancing) {\n    if (debugV) node.warn('LoadBalancing is stopped; no action');\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\n\n// -----------------------------------------------------------------------------\n// Check if ChargeNow is changed (Planned <--> Manual/Start)\n// -----------------------------------------------------------------------------\nelse if (ChargeNow !== context.get('ChargeNow') ) {\n    if (ChargeNow) {\n        if (debug) node.warn('ChargeNow changed; manual charging (2)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Now;\n    } else {\n        if (debug) node.warn('ChargeNow changed; planned charging (1)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Planned;\n    }    \n    context.set('ChargeNow', ChargeNow);\n}\n// -----------------------------------------------------------------------------\n// Check settings that can be changed by the user (VRM dashboard)\n// - Charge mode = Manual/Planned\n// - Start/stop  = Stopped/Started\n// These settings are managed by the LoadBalancer\n//\n// We do not check MaxChargeCurrent because that setting is less accessible\n// for the user and when chaged, will be reset anyway.\n//\n// EVChargeCurrent (during manual charge) is not checked either since it's\n//      limitted by MaxChargeCurrent.\n//      If the user changes to lower value, so be it - till next change.\n// -----------------------------------------------------------------------------\nelse if (EVcharger_Mode !== context.get('EVcharger_Mode')) {\n    if (debug) node.warn('EVcharger_Mode is incorrect (0)');\n    New_MaxChargeCurrent = MaxChargeCurrent_Stop; // Switch off and restart\n}\nelse if (EVcharger_Mode === EVcharger_Mode_Manual && EVcharger_StartStop !== context.get('EVcharger_StartStop')) {\n    if (debug) node.warn('EVcharger_StartStop is incorrect (0)');\n    New_MaxChargeCurrent = MaxChargeCurrent_Stop; // Switch off and restart\n}\n\n// -----------------------------------------------------------------------------\n// Avoid that every second all settings are changed again\n//  0 = Charging must be stopped (Manual + Stop)       Manual laadstroom wordt niet aangepast\n//  1 = Charging must be started (Gepland, max=6A)\n//  n = Current must be changed\n// -1 = No Action\n// -----------------------------------------------------------------------------\nelse if (EVcharger_Status === EVcharger_Status_Disconnected) {                                                      // Car is disconnected\n    if (EVcharger_Mode === EVcharger_Mode_Manual && EVcharger_StartStop === EVcharger_StartStop_Stopped) {          // Charger is Manual/Stopped\n        New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n    } else {\n        if (debug) node.warn('(disconnected) manual + stoppen (0)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Stop;\n    }\n}\n\n// STOP: If we were charging and max drops under 6; manual + stop\nelse if (   (   (EVcharger_Mode === EVcharger_Mode_Planned)                                                         // Charger is Planned\n             || (EVcharger_Mode === EVcharger_Mode_Manual && EVcharger_StartStop === EVcharger_StartStop_Started)   //         OR Manual/Started\n            )\n         && New_MaxChargeCurrent < MaxChargeCurrent_Min                                                             // Max current drops under minimum\n        ) {\n    if (debug) node.warn('manual + stoppen (0)');\n    New_MaxChargeCurrent = MaxChargeCurrent_Stop;\n}\n\n// START: If max rises above \"9\", start charging\nelse if (   (EVcharger_Mode === EVcharger_Mode_Manual && EVcharger_StartStop === EVcharger_StartStop_Stopped)       // Charger is Manual/Stopped\n         && (New_MaxChargeCurrent >= (MaxChargeCurrent_Min + MaxChargeCurrent_Delta) )                              // Max current rises above minimum\n        ) {\n    if (ChargeNow) {\n        if (debug) node.warn('Manual charging (2)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Now;\n    } else {\n        if (debug) node.warn('Planned charging (1)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Planned;\n    }    \n}\n\n// CHANGE: If max drops ... of rises at least 3A ... or rises and becomes 32A; then change\nelse if (   (    (EVcharger_Mode === EVcharger_Mode_Planned)                                                        // Charger is planned\n             ||  (EVcharger_Mode === EVcharger_Mode_Manual && EVcharger_StartStop === EVcharger_StartStop_Started)  //         OR Manual/Started\n            )\n         && (   New_MaxChargeCurrent > EVcharger_MaxChargeCurrent + MaxChargeCurrent_Delta                          // Max current rises at least DELTA \n             || New_MaxChargeCurrent < EVcharger_MaxChargeCurrent                                                   // Max current dropts\n             || (   New_MaxChargeCurrent > EVcharger_MaxChargeCurrent\n                 && New_MaxChargeCurrent === MaxChargeCurrent_Max\n                 && AvailableForCharging > EVcharger_MaxChargeCurrent + MaxChargeCurrent_Delta)                     // Available current at least DELTA (otherwise we never get to the MAX)\n            )\n        ) {\n    if (debug) node.warn('Change max current (' + New_MaxChargeCurrent + ')');\n}\n\n// No CHANGE: Then no action\nelse {\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\n\n// -----------------------------------------------------------------------------\n// Change the flow-variables:\n//      No further action until new values provided\n// Change the context-variables:\n//      The expected values so that actual status can be checked.\n// Prepare the messages:\n//      These messages will be sent to the EV charger control through 4 outputs\n// -----------------------------------------------------------------------------\nlet msgMode_1       = null;\nlet msgStartStop_2  = null;\nlet msgMax_3        = null;\nlet msgCurrent_4    = null;\nlet NodeStatus      = null;\n\nif (New_MaxChargeCurrent === MaxChargeCurrent_NoAction) {\n    // No assignments required\n}\nelse if (New_MaxChargeCurrent === MaxChargeCurrent_Stop) {\n    flow.set('EVcharger_Mode',              undefined);\n    flow.set('EVcharger_StartStop',         undefined);\n    flow.set('EVcharger_MaxChargeCurrent',  undefined);\n\n    // Manual, stopped, 32A     ==> 32A So that the planning can be adjusted to all values\n    context.set('EVcharger_Mode',               EVcharger_Mode_Manual);\n    context.set('EVcharger_StartStop',          EVcharger_StartStop_Stopped);\n    context.set('EVcharger_MaxChargeCurrent',   32);\n\n    msgMode_1       = { payload: EVcharger_Mode_Manual          };\n    msgStartStop_2  = { payload: EVcharger_StartStop_Stopped    };\n    msgMax_3        = { payload: 32                             };\n    msgCurrent_4    = null;\n    NodeStatus      = \"0:Man/Stp,Max=\" + 32;\n}\n\nelse if (New_MaxChargeCurrent === MaxChargeCurrent_Planned) {\n    flow.set('EVcharger_Mode',              undefined);\n    flow.set('EVcharger_MaxChargeCurrent',  undefined);\n\n    // Planned, 6A ==> If no schedule active, nothing happens\n    //             ==> If a schedule is active, charging wil start at a moderate 6A\n    //             ==> Max current will be set later in a next cycle\n    context.set('EVcharger_Mode',               EVcharger_Mode_Planned);\n    context.set('EVcharger_MaxChargeCurrent',   MaxChargeCurrent_Min);\n\n    msgMode_1       = { payload: EVcharger_Mode_Planned     };\n    msgStartStop_2  = null;\n    msgMax_3        = { payload: MaxChargeCurrent_Min       };\n    msgCurrent_4    = null;\n    NodeStatus      = \"1:Plan,Max=\" + MaxChargeCurrent_Min;\n}\n\nelse if (New_MaxChargeCurrent === MaxChargeCurrent_Now) {\n    flow.set('EVcharger_Mode',              undefined);\n    flow.set('EVcharger_StartStop',         undefined);\n    flow.set('EVcharger_MaxChargeCurrent',  undefined);\n\n    // Manual, started, 6A  ==> Charging wil start at a moderate 6A\n    //                      ==> Max current will be set later in a next cycle\n    context.set('EVcharger_Mode',               EVcharger_Mode_Manual);\n    context.set('EVcharger_StartStop',          EVcharger_StartStop_Started);\n    context.set('EVcharger_MaxChargeCurrent',   MaxChargeCurrent_Min);\n\n    msgMode_1       = { payload: EVcharger_Mode_Manual          };\n    msgStartStop_2  = { payload: EVcharger_StartStop_Started    };\n    msgMax_3        = { payload: MaxChargeCurrent_Min           };\n    msgCurrent_4    = { payload: MaxChargeCurrent_Min           };\n    NodeStatus      = \"2:Man/Strt,Max&Ch=\" + MaxChargeCurrent_Min;\n}\n\nelse {\n    flow.set('EVcharger_MaxChargeCurrent', undefined);\n\n    //                        ==> The maximal charge current will be set\n    context.set('EVcharger_MaxChargeCurrent', New_MaxChargeCurrent);\n\n    msgMode_1       = null;\n    msgStartStop_2  = null;\n    msgMax_3        = { payload: New_MaxChargeCurrent };\n    msgCurrent_4    = { payload: New_MaxChargeCurrent };\n    NodeStatus      = \"Max&Ch=\" + New_MaxChargeCurrent;\n}\n\n// -----------------------------------------------------------------------------\n// NodeStatus\n// -----------------------------------------------------------------------------\nif (NodeStatus !== null) {\n    const NodeStatusArray = context.get(\"NodeStatusArray\");\n    NodeStatusArray.push('[' + NodeStatus + ']');\n    if (NodeStatusArray.length > 5) NodeStatusArray.shift();\n    context.set(\"NodeStatusArray\", NodeStatusArray);\n    \n    node.status({\n        fill: \"blue\",\n        shape: \"ring\",\n        text: NodeStatusArray.join(\"\")\n    });\n}\n// -----------------------------------------------------------------------------\n// Return\n// -----------------------------------------------------------------------------\nreturn [msgMode_1, msgStartStop_2, msgMax_3, msgCurrent_4];\n","outputs":4,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\n\n// Flow variabelen (as set by the VictronNodes)\nflow.set('EVcharger_MaxChargeCurrent',      undefined);\nflow.set('EVcharger_Mode',                  undefined);\nflow.set('EVcharger_StartStop',             undefined);\nflow.set('EVcharger_Status',                undefined)\n\n// Node variabelen; the values we expect (and have set through the Victron controls)\ncontext.set('EVcharger_Mode',               undefined);\ncontext.set('EVcharger_StartStop',          undefined);\ncontext.set('EVcharger_MaxChargeCurrent',   undefined);\n\n// Node variables; the previously known switch-values\ncontext.set('LoadBalancing',                1);\ncontext.set('ChargeNow',                    0);\ncontext.set('ChargeFast',                   0);\n\ncontext.set('NodeStatusArray',              []);\n","finalize":"","libs":[],"x":820,"y":1580,"wires":[["905f9b62951fd015"],["ee970a87c6597dd7"],["317b70294aa357f5"],["e8a2e317f6044dd5"]]},{"id":"c1e0eb49f04fe91e","type":"victron-input-evcharger","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","outputs":1,"service":"com.victronenergy.evcharger/40","path":"/Mode","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/Mode","type":"enum","name":"Mode","enum":{"0":"Manual","1":"Auto","2":"Schedule"},"mode":"both"},"name":"EVcharger_Mode","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"","outputFalse":"","debounce":"","x":140,"y":1680,"wires":[["a9048c2a18681edf"]]},{"id":"72f58027d0297e55","type":"victron-input-evcharger","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","outputs":1,"service":"com.victronenergy.evcharger/40","path":"/StartStop","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/StartStop","type":"enum","name":"Start/stop charging (manual mode)","enum":{"0":"Stop","1":"Start"},"mode":"both"},"name":"EVcharger_StartStop","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"","outputFalse":"","debounce":"","x":160,"y":1740,"wires":[["35a9be14f8e9972e"]]},{"id":"a9048c2a18681edf","type":"function","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"flow","func":"flow.set('EVcharger_Mode', msg.payload)\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\nflow.set('EVchargetMode', undefined)","finalize":"","libs":[],"x":410,"y":1680,"wires":[[]]},{"id":"35a9be14f8e9972e","type":"function","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"flow","func":"// node.warn('EVcharger_StartStop flow=' + msg.payload);\nflow.set('EVcharger_StartStop', msg.payload)\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\nflow.set('EVcharger_StartStop', undefined)","finalize":"","libs":[],"x":410,"y":1740,"wires":[[]]},{"id":"b7bd1526ea58eeec","type":"victron-input-evcharger","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","outputs":1,"service":"com.victronenergy.evcharger/40","path":"/Current","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/Current","type":"float","name":"Charge current (A)"},"name":"EVcharger_ChargeCurrent","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":170,"y":1620,"wires":[["4d7ac71de0e07f5c"]]},{"id":"4d7ac71de0e07f5c","type":"function","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"flow","func":"flow.set('EVcharger_ChargeCurrent', msg.payload)\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\nflow.set('EVcharger_ChargeCurrent', undefined)","finalize":"","libs":[],"x":410,"y":1620,"wires":[[]]},{"id":"b18c1791c04f37f8","type":"victron-input-evcharger","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","outputs":1,"service":"com.victronenergy.evcharger/40","path":"/MaxCurrent","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/MaxCurrent","type":"float","name":"Maximum charge current (A)","mode":"both"},"name":"EVcharger_MaxChargeCurrent","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":190,"y":1800,"wires":[["69a4b78e851279cd"]]},{"id":"69a4b78e851279cd","type":"function","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"flow","func":"flow.set('EVcharger_MaxChargeCurrent', msg.payload)\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\nflow.set('EVcharger_MaxChargeCurrent', undefined)","finalize":"","libs":[],"x":410,"y":1800,"wires":[[]]},{"id":"94b97f4df09603df","type":"victron-input-evcharger","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","outputs":1,"service":"com.victronenergy.evcharger/40","path":"/Status","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/Status","type":"enum","name":"Status","enum":{"0":"Disconnected","1":"Connected","2":"Charging","3":"Charged","4":"Waiting for sun","5":"Waiting for RFID","6":"Waiting for start","7":"Low SOC","8":"Ground test error","9":"Welded contacts test error","10":"CP input test error (shorted)","11":"Residual current detected","12":"Undervoltage detected","13":"Overvoltage detected","14":"Overheating detected","15":"Reserved","16":"Reserved","17":"Reserved","18":"Reserved","19":"Reserved","20":"Charging limit","21":"Start charging","22":"Switching to 3 phase","23":"Switching to 1 phase","24":"Stop charging"}},"name":"EVcharger_Status","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":150,"y":1540,"wires":[["b0d1bd88c2d09b8d","45b2fc10067f501d"]]},{"id":"b0d1bd88c2d09b8d","type":"function","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"flow","func":"flow.set('EVcharger_Status', msg.payload)\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\nflow.set('EVcharger_ChargeCurrent', undefined)","finalize":"","libs":[],"x":410,"y":1540,"wires":[[]]},{"id":"e3cfb180a0055dfb","type":"victron-output-evcharger","z":"8deee5e1d7239e8f","g":"ef327f399e183450","outputs":0,"service":"com.victronenergy.evcharger/40","path":"/SetCurrent","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/SetCurrent","type":"float","name":"Set charge current (manual mode) (A)","mode":"both"},"name":"EVchargerManualCurrent","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1Operator":">","condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","condition2Enabled":false,"condition2Service":"","condition2Path":"","condition2Operator":">","logicOperator":"AND","outputTrue":"true","outputFalse":"false","outputOnChange":false,"debounce":2000,"x":1550,"y":1740,"wires":[]},{"id":"516b594a67da9985","type":"ui-button","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","group":"6d9a1e6ea3b72310","name":"","label":"Load balancing","order":1,"width":"1","height":"1","emulateClick":false,"tooltip":"","color":"","bgcolor":"","className":"","icon":"","iconPosition":"left","payload":"true","payloadType":"bool","topic":"topic","topicType":"msg","buttonColor":"","textColor":"","iconColor":"","enableClick":true,"enablePointerdown":false,"pointerdownPayload":"","pointerdownPayloadType":"str","enablePointerup":false,"pointerupPayload":"","pointerupPayloadType":"str","x":120,"y":100,"wires":[["5b822c04151bc837"]]},{"id":"5b822c04151bc837","type":"function","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"flow","func":"flow.set('LoadBalancing', 1 - flow.get('LoadBalancing'));\nmsg.topic = 'LoadBalancing'\nmsg.payload = flow.get('LoadBalancing');\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\nflow.set('LoadBalancing', 1)","finalize":"","libs":[],"x":310,"y":100,"wires":[["d35b0c7da5892c98"]]},{"id":"067dbf4b3675a8a8","type":"function","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"flow","func":"flow.set('ChargeNow', 1 - flow.get('ChargeNow'));\n\nif (flow.get('ChargeNow') && flow.get('EVcharger_Status') == 0) {\n    node.warn('ChargeNow kan niet; EV is disconnected');\n    flow.set('ChargeNow', 0);\n}\nmsg = {};\nmsg.topic = 'ChargeNow'\nmsg.payload = flow.get('ChargeNow');\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\nflow.set('ChargeNow', 0)","finalize":"","libs":[],"x":310,"y":220,"wires":[["cbddfaeccf438a09","c045ba8bba68512f"]]},{"id":"785aad5730b084c2","type":"ui-button","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","group":"6d9a1e6ea3b72310","name":"","label":"ChargeNow","order":3,"width":"1","height":"1","emulateClick":false,"tooltip":"","color":"","bgcolor":"","className":"","icon":"","iconPosition":"left","payload":"true","payloadType":"bool","topic":"topic","topicType":"msg","buttonColor":"","textColor":"","iconColor":"","enableClick":true,"enablePointerdown":false,"pointerdownPayload":"","pointerdownPayloadType":"str","enablePointerup":false,"pointerupPayload":"","pointerupPayloadType":"str","x":110,"y":220,"wires":[["067dbf4b3675a8a8"]]},{"id":"abf0012fbb4ebf3d","type":"function","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"flow","func":"flow.set('ChargeFast', 1 - flow.get('ChargeFast'));\nmsg = {};\nmsg.topic = 'ChargeFast'\nmsg.payload = flow.get('ChargeFast');\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\nflow.set('ChargeFast', 0)","finalize":"","libs":[],"x":310,"y":300,"wires":[["aeb06575af91fa07","5ede97be17690a08"]]},{"id":"11ed0151eca6274e","type":"ui-button","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","group":"6d9a1e6ea3b72310","name":"","label":"ChargeFast","order":5,"width":"1","height":"1","emulateClick":false,"tooltip":"","color":"","bgcolor":"","className":"","icon":"","iconPosition":"left","payload":"true","payloadType":"bool","topic":"topic","topicType":"msg","buttonColor":"","textColor":"","iconColor":"","enableClick":true,"enablePointerdown":false,"pointerdownPayload":"","pointerdownPayloadType":"str","enablePointerup":false,"pointerupPayload":"","pointerupPayloadType":"str","x":110,"y":300,"wires":[["abf0012fbb4ebf3d"]]},{"id":"d35b0c7da5892c98","type":"ui-switch","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"Load balancing","label":".","group":"6d9a1e6ea3b72310","order":2,"width":"1","height":"1","passthru":false,"decouple":true,"topic":"topic","topicType":"msg","style":"","className":"","layout":"row-left-swapped","clickableArea":"none","onvalue":"1","onvalueType":"num","onicon":"","oncolor":"","offvalue":"0","offvalueType":"num","officon":"","offcolor":"","x":540,"y":100,"wires":[[]]},{"id":"cbddfaeccf438a09","type":"ui-switch","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"ChargeNow","label":".","group":"6d9a1e6ea3b72310","order":4,"width":"1","height":"1","passthru":false,"decouple":true,"topic":"topic","topicType":"msg","style":"","className":"","layout":"row-left-swapped","clickableArea":"none","onvalue":"1","onvalueType":"num","onicon":"","oncolor":"","offvalue":"0","offvalueType":"num","officon":"","offcolor":"","x":530,"y":220,"wires":[[]]},{"id":"aeb06575af91fa07","type":"ui-switch","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"ChargeFast","label":".","group":"6d9a1e6ea3b72310","order":6,"width":"1","height":"1","passthru":false,"decouple":true,"topic":"topic","topicType":"msg","style":"","className":"","layout":"row-left-swapped","clickableArea":"none","onvalue":"1","onvalueType":"num","onicon":"","oncolor":"","offvalue":"0","offvalueType":"num","officon":"","offcolor":"","x":530,"y":300,"wires":[[]]},{"id":"63b02610866ce610","type":"inject","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"Set at flow start","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":true,"onceDelay":0.1,"topic":"","payload":"1","payloadType":"num","x":340,"y":60,"wires":[["d35b0c7da5892c98"]]},{"id":"6537ee0eafe622e5","type":"victron-input-evcharger","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","outputs":1,"service":"com.victronenergy.evcharger/40","path":"/MaxCurrent","serviceObj":{"service":"com.victronenergy.evcharger/40","name":"Victron EV Charger","communityTag":"evcharger"},"pathObj":{"path":"/MaxCurrent","type":"float","name":"Maximum charge current (A)","mode":"both"},"name":"EVcharger_MaxChargeCurrent r0","onlyChanges":false,"roundValues":"0","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":170,"y":1100,"wires":[["9717e8e282e427b0"]]},{"id":"2761621a1d081eb5","type":"inject","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"Reset at 7:00","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"00 07 * * *","once":true,"onceDelay":0.1,"topic":"","payload":"0","payloadType":"num","x":140,"y":260,"wires":[["fee58aa4f8d0d4e8"]]},{"id":"bb3a30989f970c7b","type":"comment","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"Move2deploy:-)","info":"","x":120,"y":580,"wires":[]},{"id":"56c0d9580d072b62","type":"delay","z":"8deee5e1d7239e8f","g":"ef327f399e183450","name":"Delay 2s","pauseType":"delay","timeout":"2","timeoutUnits":"seconds","rate":"1","nbRateUnits":"1","rateUnits":"second","randomFirst":"1","randomLast":"5","randomUnits":"seconds","drop":false,"allowrate":false,"outputs":1,"x":1500,"y":1680,"wires":[["e3cfb180a0055dfb"]]},{"id":"fee58aa4f8d0d4e8","type":"function","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"flow","func":"flow.set('ChargeNow',  0);\nflow.set('ChargeFast', 0);\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":310,"y":260,"wires":[["cbddfaeccf438a09","c045ba8bba68512f","aeb06575af91fa07","5ede97be17690a08"]]},{"id":"45b2fc10067f501d","type":"function","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"Not charging","func":"const EVcharger_Status_Charging          = 2\nconst EVcharger_Status_Charged           = 3\nconst EVcharger_Status_StartCharging     = 21       // Charging starts, after that 2\n\n\n// When fully charged, EVcharger_ChargeCurrent event is not provided!\n// To circumvent other situations, return 0 when not charging\nif (msg.payload == EVcharger_Status_Charging || msg.payload == EVcharger_Status_StartCharging) {\n    msg = null\n} else {\n    msg.payload = 0;\n}\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":310,"y":1580,"wires":[["4d7ac71de0e07f5c","87af14596757ad35"]]},{"id":"5e6395d2dcde7f36","type":"ui-dropdown","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","group":"8b7adb3c800bb4fb","name":"EVcharger_Mode","label":"Charger mode","tooltip":"","order":6,"width":"2","height":"1","passthru":false,"multiple":false,"chips":false,"clearable":false,"options":[{"label":"Manual","value":0,"type":"num"},{"label":"Auto","value":1,"type":"num"},{"label":"Scheduled","value":2,"type":"num"}],"payload":"","topic":"topic","topicType":"msg","className":"","typeIsComboBox":true,"msgTrigger":"onChange","x":1450,"y":820,"wires":[[]]},{"id":"7dd27ed899751d2e","type":"function","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"Read only","func":"// That's strong: this sets the attribute in the node and\n// the setting remains active after deploy!\n// So do not remove, but change to true if needed!\nmsg.enabled=false;\nmsg.payload=null;\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":1060,"y":780,"wires":[["5e6395d2dcde7f36","c663b01b178f888f","ff15dab6fad20f51","1cd9d445c49d0c13"]]},{"id":"153004343e89a445","type":"inject","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":true,"onceDelay":0.1,"topic":"","payload":"true","payloadType":"bool","x":910,"y":780,"wires":[["7dd27ed899751d2e"]]},{"id":"c663b01b178f888f","type":"ui-dropdown","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","group":"8b7adb3c800bb4fb","name":"EVcharger_StartStop","label":"","tooltip":"","order":7,"width":"2","height":"1","passthru":false,"multiple":false,"chips":false,"clearable":false,"options":[{"label":"Stopped","value":0,"type":"num"},{"label":"Started","value":1,"type":"num"}],"payload":"","topic":"topic","topicType":"msg","className":"","typeIsComboBox":true,"msgTrigger":"onChange","x":1460,"y":880,"wires":[[]]},{"id":"ff15dab6fad20f51","type":"ui-text-input","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","group":"8b7adb3c800bb4fb","name":"EVchargerPower","label":"EVchargerPower","order":8,"width":"2","height":"1","topic":"topic","topicType":"msg","mode":"text","tooltip":"","delay":300,"passthru":true,"sendOnDelay":false,"sendOnBlur":true,"sendOnEnter":true,"className":"","clearable":false,"sendOnClear":false,"icon":"","iconPosition":"left","iconInnerPosition":"inside","x":1450,"y":940,"wires":[[]]},{"id":"87af14596757ad35","type":"function","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"format","func":"msg.payload = msg.payload.toLocaleString('nl-NL') + ' Watt';\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":1010,"y":940,"wires":[["ff15dab6fad20f51"]]},{"id":"5e613957b8b98df6","type":"function","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"format","func":"msg.payload = msg.payload.toLocaleString('nl-NL') + ' A';\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":1010,"y":1000,"wires":[["1cd9d445c49d0c13"]]},{"id":"1cd9d445c49d0c13","type":"ui-text-input","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","group":"8b7adb3c800bb4fb","name":"MaxGridCurrent","label":"MaxGridCurrent","order":4,"width":"2","height":"1","topic":"topic","topicType":"msg","mode":"text","tooltip":"","delay":300,"passthru":true,"sendOnDelay":false,"sendOnBlur":true,"sendOnEnter":true,"className":"","clearable":false,"sendOnClear":false,"icon":"","iconPosition":"left","iconInnerPosition":"inside","x":1440,"y":1000,"wires":[[]]},{"id":"01b8fd118621525e","type":"function","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"Language texts","func":"// const Language = msg.payload;\n// flow.set(\"Language\", Language);\n    \nconst EVcharger_Mode_1 = {};\nconst EVcharger_StartStop_2 = {};\nconst EVchargerPower_3 = {};\nconst MaxGridCurrent_4 = {};\nconst EVcharger_ChargeCurrent_5 = {};\nconst EVcharger_MaxChargeCurrent_6 = {};\nconst PV_Current_7 = {};\nconst HomeCurrent_8 = {};\nconst Language_9 = {};\nconst EnergyGraph_10 = {};\nconst LoadBalancing_11 = {};\nconst ChargeNow_12 = {};\nconst Chargefast_13 = {};\n\nif (Language === \"nl\") {\n    EVcharger_Mode_1.ui_update              = { label: \"Charger modus\" };\n    EVcharger_StartStop_2.ui_update         = { label: \"Start / stop\" };\n    EVchargerPower_3.ui_update              = { label: \"Laad vermogen\",         units: \"Watt\" };\n    MaxGridCurrent_4.ui_update              = { label: \"Max netstroom\",         units: \"Ampère\" };\n    EVcharger_ChargeCurrent_5.ui_update     = { label: \"EV Laadstroom\",         units: \"Ampère\" };\n    EVcharger_MaxChargeCurrent_6.ui_update  = { label: \"EV Max laadstroom\",     units: \"Ampère\" };\n    PV_Current_7.ui_update                  = { label: \"Zonnestroom\",           units: \"Ampère\" };\n    HomeCurrent_8.ui_update                 = { label: \"Huis stroom\",           units: \"Ampère\" };\n    Language_9.ui_update                    = { label: \"Language:\"};\n    Language_9.payload                      = \"nl\";\n    EnergyGraph_10.ui_update                = { label: \"Energie verloop, afgelopen uur:\"};      // Werkt niet\n    LoadBalancing_11.ui_update              = { label: \"Balanceren:\"};\n    ChargeNow_12.ui_update                  = { label: \"Nu laden:\"};\n    Chargefast_13.ui_update                 = { label: \"Snel laden:\"};\n} else {\n    EVcharger_Mode_1.ui_update              = { label: \"Charger mode\" };\n    EVcharger_StartStop_2.ui_update         = { label: \"Start / stop\" };\n    EVchargerPower_3.ui_update              = { label: \"Charging power\",        units: \"Watt\" };\n    MaxGridCurrent_4.ui_update              = { label: \"Max grid current\",      units: \"Amps\" };\n    EVcharger_ChargeCurrent_5.ui_update     = { label: \"EV Charge current\",     units: \"Amps\" };\n    EVcharger_MaxChargeCurrent_6.ui_update  = { label: \"EV Max charge current\", units: \"Amps\" };\n    PV_Current_7.ui_update                  = { label: \"Solar current\",         units: \"Amps\" };\n    HomeCurrent_8.ui_update                 = { label: \"Home current\",          units: \"Amps\" };\n    Language_9.ui_update                    = { label: \"Language:\"};\n    Language_9.payload                      = \"en\";\n    EnergyGraph_10.ui_update                = { label: \"Energy flow, past hour:\"};              // Does not work\n    LoadBalancing_11.ui_update              = { label: \"Load balancing:\"};\n    ChargeNow_12.ui_update                  = { label: \"Charge now:\"};\n    Chargefast_13.ui_update                 = { label: \"Charge fast:\"};\n}\n\nreturn [EVcharger_Mode_1,\n    EVcharger_StartStop_2,\n    EVchargerPower_3,\n    MaxGridCurrent_4,\n    EVcharger_ChargeCurrent_5,\n    EVcharger_MaxChargeCurrent_6,\n    PV_Current_7,\n    HomeCurrent_8,\n    Language_9,\n    EnergyGraph_10,\n    LoadBalancing_11,\n    ChargeNow_12,\n    Chargefast_13\n];\n","outputs":13,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\n\nflow.set(\"Language\", 'en');\nflow.set(\"TopicLanguage\", 'en'); // Topic cannot be translated dynamically, because you get a new graph-line\n","finalize":"","libs":[],"x":1080,"y":660,"wires":[["5e6395d2dcde7f36"],["c663b01b178f888f"],["ff15dab6fad20f51"],["1cd9d445c49d0c13"],["c4c6ff8db2b9a630"],["08b7d9e157febd5a"],["6b9c5737c6920b46"],["5db3694cbc92ae8c"],["b87d822e91a95774"],["23e4a87ac32abf76"],["516b594a67da9985"],["785aad5730b084c2"],["11ed0151eca6274e"]]},{"id":"bf5a481007b73bc0","type":"ui-text","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","group":"8b7adb3c800bb4fb","order":3,"width":"1","height":"1","name":"Sp1","label":"","format":"{{msg.payload}}","layout":"row-spread","style":false,"font":"","fontSize":16,"color":"#717171","wrapText":false,"className":"","value":"payload","valueType":"msg","x":1410,"y":680,"wires":[]},{"id":"b87d822e91a95774","type":"ui-dropdown","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","group":"8b7adb3c800bb4fb","name":"Language","label":"Language:","tooltip":"","order":1,"width":"2","height":"1","passthru":false,"multiple":false,"chips":false,"clearable":false,"options":[{"label":"Nederlands","value":"nl","type":"str"},{"label":"English","value":"en","type":"str"}],"payload":"","topic":"topic","topicType":"msg","className":"","typeIsComboBox":true,"msgTrigger":"onChange","x":1420,"y":600,"wires":[["01b8fd118621525e"]]},{"id":"bda49c13243c5a37","type":"inject","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":true,"onceDelay":0.1,"topic":"taal","payload":"en","payloadType":"str","x":920,"y":660,"wires":[["01b8fd118621525e"]]},{"id":"373a71173655e6b3","type":"ui-text","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","group":"8b7adb3c800bb4fb","order":5,"width":"1","height":"1","name":"Sp1","label":"","format":"{{msg.payload}}","layout":"row-spread","style":false,"font":"","fontSize":16,"color":"#717171","wrapText":false,"className":"","value":"payload","valueType":"msg","x":1410,"y":720,"wires":[]},{"id":"1711804fa28abbf4","type":"function","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"topic","func":"msg.topic = \"PV_Current\";\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":410,"y":1400,"wires":[["a8a5cddd594ca72d","db0f6c0c67620417"]]},{"id":"656a2b6277c750ce","type":"function","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"topic","func":"msg.topic = \"HomeCurrent\";\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":410,"y":1460,"wires":[["a8a5cddd594ca72d","5db3694cbc92ae8c","ff866ead9f63bfc8"]]},{"id":"3be445b8e64fee92","type":"comment","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"No \"Only changes\" here, because discontinues graph","info":"","x":240,"y":1160,"wires":[]},{"id":"17e196593773008e","type":"ui-text","z":"8deee5e1d7239e8f","d":true,"g":"f8df38681ca0647e","group":"8b7adb3c800bb4fb","order":2,"width":"2","height":"1","name":"Sp2 Language","label":"","format":"{{msg.payload}}","layout":"row-spread","style":false,"font":"","fontSize":16,"color":"#717171","wrapText":false,"className":"","value":"payload","valueType":"msg","x":1600,"y":600,"wires":[]},{"id":"24f1170174f1d348","type":"comment","z":"8deee5e1d7239e8f","g":"7da0da7cc695c9ac","name":"Review these in your configuration","info":"PV_Current\n----------\nThis node must return the current of your SolarPanel\nSince I have connected my SolarEdge directly, I read\nthe current from that device.\n\nOther configurations may use an energy meter (e.g. ET112).\n\n\nHomecurrent\n-----------\nThis node must provide the energy used by \"Home\",\nwhich may be everything with exception of the EV-charger.\n\nI have connected a dedicated ET112 for this purpose.\n\nOther configurations may calculate the home-usage differently.\n\nAn option is:\n\nHomeCurrent = Multiplus/OutputCurrent (A) - EVcharger/ChargeCurrent.\n\nDo NOT USE:\nHomeCurrent = GridCurrent (A) - EVcharger/ChargeCurrent,\n    because that disregards (dis)charging of the battery.\n","x":340,"y":1360,"wires":[]},{"id":"ff866ead9f63bfc8","type":"join","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"","mode":"custom","build":"object","property":"","propertyType":"full","key":"topic","joiner":"\\n","joinerType":"str","useparts":false,"accumulate":true,"timeout":"","count":"4","reduceRight":false,"reduceExp":"","reduceInit":"","reduceInitType":"","reduceFixup":"","x":1110,"y":1220,"wires":[["c4872817a0e7db36"]]},{"id":"c4872817a0e7db36","type":"function","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"Sequence","func":"// -----------------------------------------------------------------------------\n// It appears that the sequence of the lines in the legenda is \"random\".\n// Therefore the streams are gathered through a union\n// And then sent in a fixed sequence.\n// -----------------------------------------------------------------------------\n\nconst p = msg.payload;\nconst pv     = Number(p.PV_Current.payload);\nconst home   = Number(p.HomeCurrent.payload);\nconst max    = Number(p.EVcharger_MaxChargeCurrent.payload);\nconst charge = Number(p.EVcharger_ChargeCurrent.payload);\n\nconst Language = flow.get(\"TopicLanguage\");\n\n// -----------------------------------------------------------------------------\n// Avoid a stream of equal messages (which delays the flow!!)\n// But update once a minute (60.000 milli seconds)\n// -----------------------------------------------------------------------------\nconst Inputs=`pv=${pv},home=${home},max=${max},charge=${charge}`;\n\nconst now  = Date.now();\nconst last = context.get('lastMessages');\nconst elapsedMs = now - last;\n\n// -----------------------------------------------------------------------------\n// Node Red function convention:\n// Send one message to output 1         --> [{}]\n// Send one message to output 1,2,3,4   --> [{},{},{},{}]\n// Send a set of messages to output 1   --> [[{},{},{},{}]]\n// -----------------------------------------------------------------------------\nif (Inputs === context.get('Inputs') && elapsedMs < 60000) {\n    return null;\n} else {\n    context.set('Inputs', Inputs);      // The messages we will send now\n    context.set('lastMessages', now);   // The time that we send the messages\n    // node.warn(Inputs);\n    if (Language === 'nl') {\n        return [[\n        { topic: \"Zonnestroom\",         payload: pv },\n        { topic: \"Huis stroom\",         payload: home },\n        { topic: \"EV Max laadstroom\",   payload: max },\n        { topic: \"EV Laadstroom\",       payload: charge }\n        ]]\n    }\n    \n    else if (Language === 'en') {\n        return [[\n        { topic: \"Solar current\",           payload: pv },\n        { topic: \"Home current\",            payload: home },\n        { topic: \"EV Max charge current\",   payload: max },\n        { topic: \"EV Charge current\",       payload: charge }\n        ]]\n    }\n    \n    else return null;\n}","outputs":1,"timeout":0,"noerr":0,"initialize":"// Code added here will be run once\n// whenever the node is started.\ncontext.set('Inputs', 'n/a');\ncontext.set('lastMessages', 0);","finalize":"","libs":[],"x":1260,"y":1220,"wires":[["23e4a87ac32abf76"]]},{"id":"9717e8e282e427b0","type":"function","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"topic","func":"msg.topic = \"EVcharger_MaxChargeCurrent\";\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":390,"y":1100,"wires":[["08b7d9e157febd5a","ff866ead9f63bfc8"]]},{"id":"1f2003f56e1733ae","type":"function","z":"8deee5e1d7239e8f","g":"f8df38681ca0647e","name":"topic","func":"msg.topic = \"EVcharger_ChargeCurrent\";\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":390,"y":1040,"wires":[["c4c6ff8db2b9a630","ff866ead9f63bfc8"]]},{"id":"4a0222071790e6cc","type":"victron-input-relay","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","outputs":1,"service":"com.victronenergy.system","path":"/Relay/0/State","serviceObj":{"service":"com.victronenergy.system","name":"Venus system","communityTag":"relay"},"pathObj":{"path":"/Relay/0/State","type":"enum","name":"Venus relay 1 state","enum":{"0":"Open","1":"Closed"},"mode":"both"},"name":"R1_ChargeNow","onlyChanges":true,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":740,"y":160,"wires":[["e8fa068459bc183a"]]},{"id":"ace1e6d533abbd7e","type":"victron-input-relay","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","outputs":1,"service":"com.victronenergy.system","path":"/Relay/1/State","serviceObj":{"service":"com.victronenergy.system","name":"Venus system","communityTag":"relay"},"pathObj":{"path":"/Relay/1/State","type":"enum","name":"Venus relay 2 state","enum":{"0":"Open","1":"Closed"},"mode":"both"},"name":"R2_ChargeFast","onlyChanges":true,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":740,"y":360,"wires":[["d4817794d1517034"]]},{"id":"c045ba8bba68512f","type":"victron-output-relay","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","outputs":0,"service":"com.victronenergy.system","path":"/Relay/0/State","serviceObj":{"service":"com.victronenergy.system","name":"Venus device"},"pathObj":{"path":"/Relay/0/State","type":"enum","name":"Venus relay 1 state","enum":{"0":"Open","1":"Closed"},"mode":"both","disabled":false},"name":"R1_ChargeNow","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1Operator":">","condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","condition2Enabled":false,"condition2Service":"","condition2Path":"","condition2Operator":">","logicOperator":"AND","outputTrue":"true","outputFalse":"false","outputOnChange":false,"debounce":2000,"x":540,"y":160,"wires":[]},{"id":"5ede97be17690a08","type":"victron-output-relay","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","outputs":0,"service":"com.victronenergy.system","path":"/Relay/1/State","serviceObj":{"service":"com.victronenergy.system","name":"Venus device"},"pathObj":{"path":"/Relay/1/State","type":"enum","name":"Venus relay 2 state","enum":{"0":"Open","1":"Closed"},"mode":"both"},"name":"R2_ChargeFast","onlyChanges":false,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1Operator":">","condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","condition2Enabled":false,"condition2Service":"","condition2Path":"","condition2Operator":">","logicOperator":"AND","outputTrue":"true","outputFalse":"false","outputOnChange":false,"debounce":2000,"x":540,"y":360,"wires":[]},{"id":"643caa9fc2d4d152","type":"comment","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"Cerbo Relay configuration","info":"In Cerbo GX:\n\nSettings, Integrations, Relays\nBoth relays: Function=Manual, Polarity = Normally Open\n\n\nSettings, Devices, Relays\nrelay1: Name=R1_ChargeNow,  function=Manual\nrelay2: Name=R2_ChargeFast, function=manual\n\nThen use the Relay Node, Relay 1 and Relay 2","x":570,"y":420,"wires":[]},{"id":"ee192613a25845d4","type":"comment","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"Cerbo Digital input configuration","info":"Cerbo GX\n\nSettings, Integrations, Digital IO\nBoth inputs: Function=Pulse meter\n\nSettings, Devices, Relays:\nTwo devices Setup: Volume=l, Inverted=off, Multiplier=1, Reset=0\n      Device=DI1_ChargeNow and DI2_ChargeFast\n\n\nThen use the Digital Input Node, select DI1_ChargeNow or DI2_ChargeFast\n\nNote that the digital input counts the number of Clicks.\nThe following function receives the events and changes into 0/1 output value for the Flow-variable.\n","x":170,"y":420,"wires":[]},{"id":"e8fa068459bc183a","type":"function","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"R1_ChargeNow check","func":"if (msg.payload != flow.get('ChargeNow')) {\n    node.warn ('R1_ChargeNow incorrect, set to correct value');\n    msg.payload = flow.get('ChargeNow');\n} else {\n    msg = null;\n}\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":940,"y":160,"wires":[["c045ba8bba68512f"]]},{"id":"d4817794d1517034","type":"function","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"R2_ChargeFast check","func":"if (msg.payload != flow.get('ChargeFast')) {\n    node.warn ('R2_ChargeFast incorrect, set to correct value');\n    msg.payload = flow.get('ChargeFast');\n} else {\n    msg = null;\n}\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":940,"y":360,"wires":[["5ede97be17690a08"]]},{"id":"7a226d56b3c6b137","type":"victron-input-digitalinput","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","outputs":1,"service":"com.victronenergy.pulsemeter/1","path":"/Aggregate","serviceObj":{"service":"com.victronenergy.pulsemeter/1","name":"DI1_ChargeNow","communityTag":"digitalinput"},"pathObj":{"path":"/Aggregate","type":"float","name":"Pulse meter aggregate"},"name":"D1_ChargeNow","onlyChanges":true,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":120,"y":160,"wires":[["067dbf4b3675a8a8"]]},{"id":"60a31a50a2c1d532","type":"victron-input-digitalinput","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","outputs":1,"service":"com.victronenergy.pulsemeter/2","path":"/Aggregate","serviceObj":{"service":"com.victronenergy.pulsemeter/2","name":"DI2_ChargeFast","communityTag":"digitalinput"},"pathObj":{"path":"/Aggregate","type":"float","name":"Pulse meter aggregate"},"name":"DI2_ChargeFast","onlyChanges":true,"roundValues":"no","rateLimit":0,"conditionalMode":false,"condition1HysteresisEnabled":false,"condition1HysteresisThreshold":"","outputTrue":"true","outputFalse":"false","debounce":"2000","x":120,"y":360,"wires":[["abf0012fbb4ebf3d"]]},{"id":"905f9b62951fd015","type":"function","z":"8deee5e1d7239e8f","g":"06ca97892366c686","name":"Mode","func":"node.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: String(msg.payload)\n});\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":1230,"y":1500,"wires":[["a7b15e4746b8e465"]]},{"id":"ee970a87c6597dd7","type":"function","z":"8deee5e1d7239e8f","g":"06ca97892366c686","name":"StartStop","func":"node.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: String(msg.payload)\n});\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":1240,"y":1560,"wires":[["14a80167093bc345"]]},{"id":"317b70294aa357f5","type":"function","z":"8deee5e1d7239e8f","g":"06ca97892366c686","name":"MaxCurrent","func":"node.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: String(msg.payload)\n});\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":1250,"y":1620,"wires":[["d672bd743fbbdf38"]]},{"id":"e8a2e317f6044dd5","type":"function","z":"8deee5e1d7239e8f","g":"06ca97892366c686","name":"ChargeCurrent","func":"node.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: String(msg.payload)\n});\n\nreturn msg;","outputs":1,"timeout":0,"noerr":0,"initialize":"","finalize":"","libs":[],"x":1260,"y":1680,"wires":[["56c0d9580d072b62"]]},{"id":"ac368e7df1c07d42","type":"comment","z":"8deee5e1d7239e8f","g":"3c91c6bc96f75c08","name":"ChargeNow / ChargeFast initial behaviour","info":"ChargeNow and ChargeFast are initially set to 0 in the EVcharger_MaxChargeCurrent node (startup code).\n\nIf (one of) the relays was closed at flow-startup, a message is given and the relay is opened.\n\nSo we do not start with the initial state of the relay.\nBy Design.","x":820,"y":260,"wires":[]},{"id":"8b7adb3c800bb4fb","type":"ui-group","name":"Actuele waarden","page":"5added80dbe85c4b","width":"12","height":"4","order":2,"showTitle":false,"className":"","visible":"true","disabled":"false","groupType":"default","keepLoaded":false,"tab":""},{"id":"ae7759dbca1afb3a","type":"ui-group","name":"Historisch overzicht","page":"5added80dbe85c4b","width":"12","height":"8","order":3,"showTitle":false,"className":"","visible":"true","disabled":"false","groupType":"default","keepLoaded":false,"tab":""},{"id":"6d9a1e6ea3b72310","type":"ui-group","name":"Besturing","page":"5added80dbe85c4b","width":"6","height":1,"order":1,"showTitle":false,"className":"","visible":"true","disabled":"false","groupType":"default","keepLoaded":false,"tab":""},{"id":"5added80dbe85c4b","type":"ui-page","name":"EV Dynamic Load Balancer","ui":"574cbcd19e1375b5","path":"/EVdynamicLoadBalancer","icon":"home","layout":"grid","theme":"e9cacdeb96cb7651","breakpoints":[{"name":"Default","px":"0","cols":"3"},{"name":"Tablet","px":"576","cols":"6"},{"name":"Small Desktop","px":"768","cols":"9"},{"name":"Desktop","px":"1024","cols":"12"}],"tabs":[],"order":1,"className":"","visible":true,"disabled":false},{"id":"574cbcd19e1375b5","type":"ui-base","name":"Tulipano dashboard","path":"/dashboard","appIcon":"","includeClientData":true,"acceptsClientConfig":["ui-notification","ui-control"],"showPathInSidebar":false,"headerContent":"dashpage","navigationStyle":"default","titleBarStyle":"default","showReconnectNotification":true,"notificationDisplayTime":1,"showDisconnectNotification":true,"allowInstall":false},{"id":"e9cacdeb96cb7651","type":"ui-theme","name":"Victron Dark","colors":{"surface":"#172536","primary":"#2476b9","bgPage":"#172536","groupBg":"#24394d","groupOutline":"#2476b9"},"sizes":{"density":"default","pagePadding":"12px","groupGap":"12px","groupBorderRadius":"4px","widgetGap":"12px"}},{"id":"e987a86037a5b702","type":"global-config","env":[],"modules":{"@victronenergy/node-red-contrib-victron":"1.7.27","@flowfuse/node-red-dashboard":"1.36.1"}}]
+[
+    {
+        "id": "8deee5e1d7239e8f",
+        "type": "tab",
+        "label": "EV Load Balancer",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "f8df38681ca0647e",
+        "type": "group",
+        "z": "8deee5e1d7239e8f",
+        "name": "Dashboard",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "6b9c5737c6920b46",
+            "5db3694cbc92ae8c",
+            "08b7d9e157febd5a",
+            "c4c6ff8db2b9a630",
+            "23e4a87ac32abf76",
+            "c663b01b178f888f",
+            "5e6395d2dcde7f36",
+            "153004343e89a445",
+            "7dd27ed899751d2e",
+            "ff15dab6fad20f51",
+            "87af14596757ad35",
+            "5e613957b8b98df6",
+            "1cd9d445c49d0c13",
+            "01b8fd118621525e",
+            "bf5a481007b73bc0",
+            "b87d822e91a95774",
+            "bda49c13243c5a37",
+            "373a71173655e6b3",
+            "db0f6c0c67620417",
+            "6537ee0eafe622e5",
+            "0723d7112f1a8d16",
+            "c74c67fa8363ee16",
+            "e6066927d8f2f794",
+            "653c8a93a906c16c",
+            "bb3a30989f970c7b",
+            "3be445b8e64fee92",
+            "17e196593773008e",
+            "ff866ead9f63bfc8",
+            "c4872817a0e7db36",
+            "9717e8e282e427b0",
+            "1f2003f56e1733ae"
+        ],
+        "x": 14,
+        "y": 536.5,
+        "w": 1692,
+        "h": 724.5
+    },
+    {
+        "id": "7da0da7cc695c9ac",
+        "type": "group",
+        "z": "8deee5e1d7239e8f",
+        "name": "EV Load Balancer",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "78dc222398066ccc",
+            "84987e892c593d6a",
+            "c1e0eb49f04fe91e",
+            "72f58027d0297e55",
+            "a9048c2a18681edf",
+            "35a9be14f8e9972e",
+            "b7bd1526ea58eeec",
+            "4d7ac71de0e07f5c",
+            "b18c1791c04f37f8",
+            "69a4b78e851279cd",
+            "94b97f4df09603df",
+            "b0d1bd88c2d09b8d",
+            "45b2fc10067f501d",
+            "1711804fa28abbf4",
+            "656a2b6277c750ce",
+            "809dd00a76b0af77",
+            "24f1170174f1d348",
+            "ef327f399e183450",
+            "06ca97892366c686",
+            "a1f0d20db98a8abf"
+        ],
+        "x": 8,
+        "y": 1279,
+        "w": 1704,
+        "h": 562
+    },
+    {
+        "id": "3c91c6bc96f75c08",
+        "type": "group",
+        "z": "8deee5e1d7239e8f",
+        "name": "Control panel",
+        "style": {
+            "stroke": "#0070c0",
+            "label": true,
+            "color": "#0070c0"
+        },
+        "nodes": [
+            "63b02610866ce610",
+            "516b594a67da9985",
+            "785aad5730b084c2",
+            "5b822c04151bc837",
+            "067dbf4b3675a8a8",
+            "d35b0c7da5892c98",
+            "cbddfaeccf438a09",
+            "2761621a1d081eb5",
+            "11ed0151eca6274e",
+            "abf0012fbb4ebf3d",
+            "aeb06575af91fa07",
+            "fee58aa4f8d0d4e8",
+            "4a0222071790e6cc",
+            "ace1e6d533abbd7e",
+            "c045ba8bba68512f",
+            "5ede97be17690a08",
+            "643caa9fc2d4d152",
+            "ee192613a25845d4",
+            "e8fa068459bc183a",
+            "d4817794d1517034",
+            "7a226d56b3c6b137",
+            "60a31a50a2c1d532",
+            "ac368e7df1c07d42"
+        ],
+        "x": 14,
+        "y": 19,
+        "w": 1052,
+        "h": 442
+    },
+    {
+        "id": "809dd00a76b0af77",
+        "type": "group",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "PV and Home devices",
+        "style": {
+            "stroke": "#9363b7",
+            "fill": "#dbcbe7",
+            "label": true,
+            "fill-opacity": "0.41",
+            "color": "#6f2fa0"
+        },
+        "nodes": [
+            "854cd9d0cd5f2d26",
+            "24eb05d08b5ff192"
+        ],
+        "x": 34,
+        "y": 1359,
+        "w": 212,
+        "h": 142
+    },
+    {
+        "id": "ef327f399e183450",
+        "type": "group",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "EV charger controls",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "a7b15e4746b8e465",
+            "14a80167093bc345",
+            "d672bd743fbbdf38",
+            "56c0d9580d072b62",
+            "e3cfb180a0055dfb"
+        ],
+        "x": 1414,
+        "y": 1459,
+        "w": 272,
+        "h": 322
+    },
+    {
+        "id": "06ca97892366c686",
+        "type": "group",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "Last commands to EV charger",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "905f9b62951fd015",
+            "ee970a87c6597dd7",
+            "317b70294aa357f5",
+            "e8a2e317f6044dd5"
+        ],
+        "x": 1154,
+        "y": 1459,
+        "w": 212,
+        "h": 262
+    },
+    {
+        "id": "a1f0d20db98a8abf",
+        "type": "group",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "Load balancer Brain",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "a8a5cddd594ca72d",
+            "e1c24af471a79829"
+        ],
+        "x": 574,
+        "y": 1459,
+        "w": 492,
+        "h": 177
+    },
+    {
+        "id": "854cd9d0cd5f2d26",
+        "type": "victron-input-acload",
+        "z": "8deee5e1d7239e8f",
+        "g": "809dd00a76b0af77",
+        "outputs": 1,
+        "service": "com.victronenergy.acload/32",
+        "path": "/Ac/L1/Current",
+        "serviceObj": {
+            "service": "com.victronenergy.acload/32",
+            "name": "ET112|Huis",
+            "communityTag": "acload"
+        },
+        "pathObj": {
+            "path": "/Ac/L1/Current",
+            "type": "float",
+            "name": "L1 Current (A)"
+        },
+        "name": "HomeCurrent r1",
+        "onlyChanges": false,
+        "roundValues": "1",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 140,
+        "y": 1460,
+        "wires": [
+            [
+                "656a2b6277c750ce"
+            ]
+        ]
+    },
+    {
+        "id": "0723d7112f1a8d16",
+        "type": "victron-input-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "outputs": 1,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/Current",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/Current",
+            "type": "float",
+            "name": "Charge current (A)"
+        },
+        "name": "EVcharger_ChargeCurrent r1",
+        "onlyChanges": false,
+        "roundValues": "1",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 160,
+        "y": 1040,
+        "wires": [
+            [
+                "1f2003f56e1733ae"
+            ]
+        ]
+    },
+    {
+        "id": "78dc222398066ccc",
+        "type": "victron-input-vebus",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "outputs": 1,
+        "service": "com.victronenergy.vebus/276",
+        "path": "/Ac/ActiveIn/CurrentLimit",
+        "serviceObj": {
+            "service": "com.victronenergy.vebus/276",
+            "name": "MultiPlus-II 48/5000/70-50",
+            "communityTag": "vebus"
+        },
+        "pathObj": {
+            "path": "/Ac/ActiveIn/CurrentLimit",
+            "type": "float",
+            "name": "Active input current limit (A)",
+            "mode": "both"
+        },
+        "name": "MaxGridCurrent r0",
+        "onlyChanges": false,
+        "roundValues": "0",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 150,
+        "y": 1320,
+        "wires": [
+            [
+                "84987e892c593d6a"
+            ]
+        ]
+    },
+    {
+        "id": "24eb05d08b5ff192",
+        "type": "victron-input-pvinverter",
+        "z": "8deee5e1d7239e8f",
+        "g": "809dd00a76b0af77",
+        "outputs": 1,
+        "service": "com.victronenergy.pvinverter/20",
+        "path": "/Ac/L1/Current",
+        "serviceObj": {
+            "service": "com.victronenergy.pvinverter/20",
+            "name": "SolarEdge  SE5000H-RWBMNBF54",
+            "communityTag": "pvinverter"
+        },
+        "pathObj": {
+            "path": "/Ac/L1/Current",
+            "type": "float",
+            "name": "L1 Current (A)"
+        },
+        "name": "PV_Current r1",
+        "onlyChanges": false,
+        "roundValues": "1",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 130,
+        "y": 1400,
+        "wires": [
+            [
+                "1711804fa28abbf4"
+            ]
+        ]
+    },
+    {
+        "id": "a8a5cddd594ca72d",
+        "type": "join",
+        "z": "8deee5e1d7239e8f",
+        "g": "a1f0d20db98a8abf",
+        "name": "Join AC stromen",
+        "mode": "custom",
+        "build": "object",
+        "property": "",
+        "propertyType": "full",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "useparts": false,
+        "accumulate": true,
+        "timeout": "",
+        "count": "3",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 690,
+        "y": 1500,
+        "wires": [
+            [
+                "e1c24af471a79829"
+            ]
+        ]
+    },
+    {
+        "id": "08b7d9e157febd5a",
+        "type": "ui-gauge",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "EVcharger_MaxChargeCurrent",
+        "group": "8b7adb3c800bb4fb",
+        "order": 11,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "3",
+        "height": "3",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "max EV laadstroom",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "Ampere",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#e5484d",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "6",
+                "color": "#f5a623",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "16",
+                "color": "#35b86b",
+                "text": "",
+                "textType": "value"
+            }
+        ],
+        "min": 0,
+        "max": "40",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1490,
+        "y": 1100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6b9c5737c6920b46",
+        "type": "ui-gauge",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "PV_Current",
+        "group": "8b7adb3c800bb4fb",
+        "order": 9,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "3",
+        "height": "3",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Opgewekte zonne-energie",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "A",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#2585d8",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "10",
+                "color": "#36b9e9",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "15",
+                "color": "#35b86b",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "20",
+        "sizeThickness": "16",
+        "sizeGap": "4",
+        "sizeKeyThickness": "8",
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1430,
+        "y": 1140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5db3694cbc92ae8c",
+        "type": "ui-gauge",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "HomeCurrent",
+        "group": "8b7adb3c800bb4fb",
+        "order": 10,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "3",
+        "height": "3",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Gebruikte stroom in huis",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "A",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#35b86b",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "16",
+                "color": "#f5a623",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "32",
+                "color": "#e5484d",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "40",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1440,
+        "y": 1180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d672bd743fbbdf38",
+        "type": "victron-output-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "ef327f399e183450",
+        "outputs": 0,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/MaxCurrent",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/MaxCurrent",
+            "type": "float",
+            "name": "Maximum charge current (A)",
+            "mode": "both"
+        },
+        "name": "EVchargerMaxCurrent",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1Operator": ">",
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "condition2Enabled": false,
+        "condition2Service": "",
+        "condition2Path": "",
+        "condition2Operator": ">",
+        "logicOperator": "AND",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "outputOnChange": false,
+        "debounce": 2000,
+        "x": 1540,
+        "y": 1620,
+        "wires": []
+    },
+    {
+        "id": "84987e892c593d6a",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "topic",
+        "func": "msg.topic = \"MaxGridCurrent\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 1320,
+        "wires": [
+            [
+                "a8a5cddd594ca72d",
+                "5e613957b8b98df6"
+            ]
+        ]
+    },
+    {
+        "id": "db0f6c0c67620417",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "NOT null",
+        "func": "if (msg.payload == null) { msg.payload=0 };\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 920,
+        "y": 1140,
+        "wires": [
+            [
+                "6b9c5737c6920b46",
+                "ff866ead9f63bfc8"
+            ]
+        ]
+    },
+    {
+        "id": "c4c6ff8db2b9a630",
+        "type": "ui-gauge",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "EVcharger_ChargeCurrent",
+        "group": "8b7adb3c800bb4fb",
+        "order": 12,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "3",
+        "height": "3",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "EV laadstroom",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "Ampere",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#e5484d",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "6",
+                "color": "#f5a623",
+                "text": "",
+                "textType": "value"
+            },
+            {
+                "from": "16",
+                "color": "#35b86b",
+                "text": "",
+                "textType": "value"
+            }
+        ],
+        "min": 0,
+        "max": "40",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1480,
+        "y": 1040,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "23e4a87ac32abf76",
+        "type": "ui-chart",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "group": "ae7759dbca1afb3a",
+        "name": "EnergyGraph",
+        "label": "",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Ampère (A)",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "0",
+        "ymax": "40",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": "1",
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#35b86b",
+            "#f5a623",
+            "#36b9e9",
+            "#a78bfa",
+            "#000001",
+            "#000001",
+            "#000001",
+            "#000001",
+            "#000001"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "12",
+        "height": "5",
+        "className": "",
+        "interpolation": "linear",
+        "x": 1430,
+        "y": 1220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a7b15e4746b8e465",
+        "type": "victron-output-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "ef327f399e183450",
+        "outputs": 0,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/Mode",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/Mode",
+            "type": "enum",
+            "name": "Mode",
+            "enum": {
+                "0": "Manual",
+                "1": "Auto",
+                "2": "Schedule"
+            },
+            "mode": "both"
+        },
+        "name": "EVcharger_Mode",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1Operator": ">",
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "condition2Enabled": false,
+        "condition2Service": "",
+        "condition2Path": "",
+        "condition2Operator": ">",
+        "logicOperator": "AND",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "outputOnChange": false,
+        "debounce": 2000,
+        "x": 1530,
+        "y": 1500,
+        "wires": []
+    },
+    {
+        "id": "14a80167093bc345",
+        "type": "victron-output-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "ef327f399e183450",
+        "outputs": 0,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/StartStop",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/StartStop",
+            "type": "enum",
+            "name": "Start/stop charging (manual mode)",
+            "enum": {
+                "0": "Stop",
+                "1": "Start"
+            },
+            "mode": "both"
+        },
+        "name": "EVcharger_StartStop",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1Operator": ">",
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "condition2Enabled": false,
+        "condition2Service": "",
+        "condition2Path": "",
+        "condition2Operator": ">",
+        "logicOperator": "AND",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "outputOnChange": false,
+        "debounce": 2000,
+        "x": 1540,
+        "y": 1560,
+        "wires": []
+    },
+    {
+        "id": "e6066927d8f2f794",
+        "type": "victron-input-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "outputs": 1,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/Mode",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/Mode",
+            "type": "enum",
+            "name": "Mode",
+            "enum": {
+                "0": "Manual",
+                "1": "Auto",
+                "2": "Schedule"
+            },
+            "mode": "both"
+        },
+        "name": "EVcharger_Mode ch",
+        "onlyChanges": true,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 130,
+        "y": 820,
+        "wires": [
+            [
+                "5e6395d2dcde7f36"
+            ]
+        ]
+    },
+    {
+        "id": "653c8a93a906c16c",
+        "type": "victron-input-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "outputs": 1,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/StartStop",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/StartStop",
+            "type": "enum",
+            "name": "Start/stop charging (manual mode)",
+            "enum": {
+                "0": "Stop",
+                "1": "Start"
+            },
+            "mode": "both"
+        },
+        "name": "EVcharger_StartStop ch",
+        "onlyChanges": true,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 150,
+        "y": 880,
+        "wires": [
+            [
+                "c663b01b178f888f"
+            ]
+        ]
+    },
+    {
+        "id": "c74c67fa8363ee16",
+        "type": "victron-input-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "outputs": 1,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/Ac/L1/Power",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/Ac/L1/Power",
+            "type": "float",
+            "name": "L1 Power (W)"
+        },
+        "name": "EVchargerPower r0,ch",
+        "onlyChanges": true,
+        "roundValues": "0",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 140,
+        "y": 940,
+        "wires": [
+            [
+                "87af14596757ad35"
+            ]
+        ]
+    },
+    {
+        "id": "e1c24af471a79829",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "a1f0d20db98a8abf",
+        "name": "EVcharger_MaxChargeCurrent ............................................",
+        "func": "OngedeclareerdeVariabeleGeeftGeenFout = 123;                // eslint-disable-line no-undef\n//------------------------------------------------------------------------------\nconst p = msg.payload;\nconst HomeCurrent    = Number(p.HomeCurrent.payload);\nconst PV_Current     = Number(p.PV_Current.payload);\nlet   MaxGridCurrent = Number(p.MaxGridCurrent.payload);\n\nif (false) {\n    MaxGridCurrent = 14;    // Then we can test with the water cooker\n                            // Mind: a lower value will disable charging!\n}\n\n// -----------------------------------------------------------------------------\n// This is the base calculation for New_MaxChargeCurrent\n// -----------------------------------------------------------------------------\nlet AvailableForCharging = MaxGridCurrent + PV_Current - HomeCurrent - 1;\nAvailableForCharging = Math.round(AvailableForCharging); // Whole Amperes\n\n// Let's start with this value.\nlet New_MaxChargeCurrent = AvailableForCharging;\n\n//------------------------------------------------------------------------------\n// Now process the known maximum value\n//------------------------------------------------------------------------------\nconst MaxChargeCurrent_NoAction = -1;\nconst MaxChargeCurrent_Stop     =  0;   // Stop the EV-charger\nconst MaxChargeCurrent_Planned  =  1;   // Change EV-charger to planned\nconst MaxChargeCurrent_Now      =  2;   // Change EV-charger to manual\n\nconst MaxChargeCurrent_Min      =  6;\nlet   MaxChargeCurrent_Max      = 20;   // We usually charge with 20A (less losses)\nconst MaxChargeCurrent_Delta    =  3;   // Hysteresis\n\n//------------------------------------------------------------------------------\nconst debug  = true;    // Status changes, moderate output\nconst debugV = false;   // Verbose debugging\nif (debugV) node.warn('optimize MaxChargeCurrent input=' + New_MaxChargeCurrent);\n\n//------------------------------------------------------------------------------\n// External switches to modify behaviour\n// - LoadBalancing: disable load balancing, which is handy when programming the\n//                  charger avoiding contradicting settings.\n// - ChargeNow:     implies Manual/Started\n// - ChargeFast:    load with (maximally) 32A\n//------------------------------------------------------------------------------\nconst LoadBalancing = flow.get('LoadBalancing');\nconst ChargeNow     = flow.get('ChargeNow');\nconst ChargeFast    = flow.get('ChargeFast');\n\nif (ChargeFast) { MaxChargeCurrent_Max = 32 }  // Bij ChargeFast met 32A\nNew_MaxChargeCurrent = Math.min(New_MaxChargeCurrent, MaxChargeCurrent_Max);\n\n//------------------------------------------------------------------------------\n// Victron constants\n//------------------------------------------------------------------------------\n/* eslint-disable no-unused-vars */\nconst EVcharger_Mode_Manual              = 0;\nconst EVcharger_Mode_Automatic           = 1;\nconst EVcharger_Mode_Planned             = 2;\n\nconst EVcharger_StartStop_Stopped        = 0;\nconst EVcharger_StartStop_Started        = 1;\n\nconst EVcharger_Status_Disconnected      = 0;\nconst EVcharger_Status_Connected         = 1;\nconst EVcharger_Status_Charging          = 2;\nconst EVcharger_Status_Charged           = 3;\nconst EVcharger_Status_WaitingForSun     = 4;\nconst EVcharger_Status_WaitingForRFID    = 5;\nconst EVcharger_Status_WaitingForStart   = 6;       // Planned, outside schedule\n                                                    // Manual, stopped\nconst EVcharger_Status_LowSOC            = 7;\nconst EVcharger_Status_ChargingLimit     = 20;\nconst EVcharger_Status_StartCharging     = 21;      // Charging starts, then 2\nconst EVcharger_Status_StopCharging      = 24;\n/* eslint-enable no-unused-vars */\n//------------------------------------------------------------------------------\n// The desired charging current is known now\n// Now decide what command must be givem based upon current EV status\n//------------------------------------------------------------------------------\nconst EVcharger_Mode              = flow.get('EVcharger_Mode');\nconst EVcharger_StartStop         = flow.get('EVcharger_StartStop');\nconst EVcharger_Status            = flow.get('EVcharger_Status');\nconst EVcharger_ChargeCurrent     = flow.get('EVcharger_ChargeCurrent');                 // eslint-disable-line no-unused-vars\nconst EVcharger_MaxChargeCurrent  = flow.get('EVcharger_MaxChargeCurrent');\n\n// -----------------------------------------------------------------------------\n// If the car is NOT charging, New_MaxChargeCurrent can be set to max.\n// -----------------------------------------------------------------------------\nif (EVcharger_Status === undefined) {\n    if (debugV) node.warn('No check possible --> Use MaxChargeCurrent.');\n}\nelse if (EVcharger_Status === EVcharger_Status_StartCharging || EVcharger_Status === EVcharger_Status_Charging) {\n    if (debugV) node.warn('Car is charging --> Use MaxChargeCurrent!');\n}\nelse {\n    if (debugV) node.warn('Car is not charging --> 32A');\n    New_MaxChargeCurrent = MaxChargeCurrent_Max;\n}\n\n// -----------------------------------------------------------------------------\n// Wait until EVcharger variables are set again.\n// Some variables are set to undefined even when we do not modify, so don't \n//      change the input to \"change only\"!\n// -----------------------------------------------------------------------------\nif (EVcharger_Status === undefined) {\n    if (debugV) node.warn('EVcharger_Status is unknown');\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\nelse if (EVcharger_Mode === undefined) {\n    if (debugV) node.warn('EVcharger_Mode is unknown');\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\nelse if (EVcharger_StartStop === undefined) {\n    if (debugV) node.warn('EVcharger_StartStop is unknown');\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\nelse if (EVcharger_MaxChargeCurrent === undefined) {\n    if (debugV) node.warn('EVcharger_MaxChargeCurrent is unknown');\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\n\n// -----------------------------------------------------------------------------\n// If context variables not yet set, initialize.\n// -----------------------------------------------------------------------------\nelse if (context.get('EVcharger_Mode') === undefined) {\n    // Let's assume during start-up, the actual status is correct\n    // This avoids that, during start-up, the charger us stopped and immediatly\n    // started again.\n\n    if (false) {\n        if (debug) node.warn('Initialise with stop');\n        New_MaxChargeCurrent = MaxChargeCurrent_Stop;\n    } else {\n        if (debug) node.warn('Initialise with actual values');\n        context.set('EVcharger_Mode',               EVcharger_Mode);\n        context.set('EVcharger_StartStop',          EVcharger_StartStop);\n        context.set('EVcharger_MaxChargeCurrent',   EVcharger_MaxChargeCurrent);\n        New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n    }\n}\n// -----------------------------------------------------------------------------\n// Check if LoadBalancing is changed / is disabled\n// -----------------------------------------------------------------------------\nelse if (LoadBalancing !== context.get('LoadBalancing') ) {\n    if (!LoadBalancing) {\n        if (debug) node.warn('LoadBalancing is stopped (0)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Stop;\n    } else {\n        if (debug) node.warn('LoadBalancing is resumed');\n    }\n    context.set('LoadBalancing', LoadBalancing);\n}\nelse if (!LoadBalancing) {\n    if (debugV) node.warn('LoadBalancing is stopped; no action');\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\n\n// -----------------------------------------------------------------------------\n// Check if ChargeNow is changed (Planned <--> Manual/Start)\n// -----------------------------------------------------------------------------\nelse if (ChargeNow !== context.get('ChargeNow') ) {\n    if (ChargeNow) {\n        if (debug) node.warn('ChargeNow changed; manual charging (2)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Now;\n    } else {\n        if (debug) node.warn('ChargeNow changed; planned charging (1)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Planned;\n    }    \n    context.set('ChargeNow', ChargeNow);\n}\n// -----------------------------------------------------------------------------\n// Check settings that can be changed by the user (VRM dashboard)\n// - Charge mode = Manual/Planned\n// - Start/stop  = Stopped/Started\n// These settings are managed by the LoadBalancer\n//\n// We do not check MaxChargeCurrent because that setting is less accessible\n// for the user and when chaged, will be reset anyway.\n//\n// EVChargeCurrent (during manual charge) is not checked either since it's\n//      limitted by MaxChargeCurrent.\n//      If the user changes to lower value, so be it - till next change.\n// -----------------------------------------------------------------------------\nelse if (EVcharger_Mode !== context.get('EVcharger_Mode')) {\n    if (debug) node.warn('EVcharger_Mode is incorrect (0)');\n    New_MaxChargeCurrent = MaxChargeCurrent_Stop; // Switch off and restart\n}\nelse if (EVcharger_Mode === EVcharger_Mode_Manual && EVcharger_StartStop !== context.get('EVcharger_StartStop')) {\n    if (debug) node.warn('EVcharger_StartStop is incorrect (0)');\n    New_MaxChargeCurrent = MaxChargeCurrent_Stop; // Switch off and restart\n}\n\n// -----------------------------------------------------------------------------\n// Avoid that every second all settings are changed again\n//  0 = Charging must be stopped (Manual + Stop)       Manual laadstroom wordt niet aangepast\n//  1 = Charging must be started (Gepland, max=6A)\n//  n = Current must be changed\n// -1 = No Action\n// -----------------------------------------------------------------------------\nelse if (EVcharger_Status === EVcharger_Status_Disconnected) {                                                      // Car is disconnected\n    if (EVcharger_Mode === EVcharger_Mode_Manual && EVcharger_StartStop === EVcharger_StartStop_Stopped) {          // Charger is Manual/Stopped\n        New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n    } else {\n        if (debug) node.warn('(disconnected) manual + stoppen (0)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Stop;\n    }\n}\n\n// STOP: If we were charging and max drops under 6; manual + stop\nelse if (   (   (EVcharger_Mode === EVcharger_Mode_Planned)                                                         // Charger is Planned\n             || (EVcharger_Mode === EVcharger_Mode_Manual && EVcharger_StartStop === EVcharger_StartStop_Started)   //         OR Manual/Started\n            )\n         && New_MaxChargeCurrent < MaxChargeCurrent_Min                                                             // Max current drops under minimum\n        ) {\n    if (debug) node.warn('manual + stoppen (0)');\n    New_MaxChargeCurrent = MaxChargeCurrent_Stop;\n}\n\n// START: If max rises above \"9\", start charging\nelse if (   (EVcharger_Mode === EVcharger_Mode_Manual && EVcharger_StartStop === EVcharger_StartStop_Stopped)       // Charger is Manual/Stopped\n         && (New_MaxChargeCurrent >= (MaxChargeCurrent_Min + MaxChargeCurrent_Delta) )                              // Max current rises above minimum\n        ) {\n    if (ChargeNow) {\n        if (debug) node.warn('Manual charging (2)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Now;\n    } else {\n        if (debug) node.warn('Planned charging (1)');\n        New_MaxChargeCurrent = MaxChargeCurrent_Planned;\n    }    \n}\n\n// CHANGE: If max drops ... of rises at least 3A ... or rises and becomes 32A; then change\nelse if (   (    (EVcharger_Mode === EVcharger_Mode_Planned)                                                        // Charger is planned\n             ||  (EVcharger_Mode === EVcharger_Mode_Manual && EVcharger_StartStop === EVcharger_StartStop_Started)  //         OR Manual/Started\n            )\n         && (   New_MaxChargeCurrent > EVcharger_MaxChargeCurrent + MaxChargeCurrent_Delta                          // Max current rises at least DELTA \n             || New_MaxChargeCurrent < EVcharger_MaxChargeCurrent                                                   // Max current dropts\n             || (   New_MaxChargeCurrent > EVcharger_MaxChargeCurrent\n                 && New_MaxChargeCurrent === MaxChargeCurrent_Max\n                 && AvailableForCharging > EVcharger_MaxChargeCurrent + MaxChargeCurrent_Delta)                     // Available current at least DELTA (otherwise we never get to the MAX)\n            )\n        ) {\n    if (debug) node.warn('Change max current (' + New_MaxChargeCurrent + ')');\n}\n\n// No CHANGE: Then no action\nelse {\n    New_MaxChargeCurrent = MaxChargeCurrent_NoAction;\n}\n\n// -----------------------------------------------------------------------------\n// Change the flow-variables:\n//      No further action until new values provided\n// Change the context-variables:\n//      The expected values so that actual status can be checked.\n// Prepare the messages:\n//      These messages will be sent to the EV charger control through 4 outputs\n// -----------------------------------------------------------------------------\nlet msgMode_1       = null;\nlet msgStartStop_2  = null;\nlet msgMax_3        = null;\nlet msgCurrent_4    = null;\nlet NodeStatus      = null;\n\nif (New_MaxChargeCurrent === MaxChargeCurrent_NoAction) {\n    // No assignments required\n}\nelse if (New_MaxChargeCurrent === MaxChargeCurrent_Stop) {\n    flow.set('EVcharger_Mode',              undefined);\n    flow.set('EVcharger_StartStop',         undefined);\n    flow.set('EVcharger_MaxChargeCurrent',  undefined);\n\n    // Manual, stopped, 32A     ==> 32A So that the planning can be adjusted to all values\n    context.set('EVcharger_Mode',               EVcharger_Mode_Manual);\n    context.set('EVcharger_StartStop',          EVcharger_StartStop_Stopped);\n    context.set('EVcharger_MaxChargeCurrent',   32);\n\n    msgMode_1       = { payload: EVcharger_Mode_Manual          };\n    msgStartStop_2  = { payload: EVcharger_StartStop_Stopped    };\n    msgMax_3        = { payload: 32                             };\n    msgCurrent_4    = null;\n    NodeStatus      = \"0:Man/Stp,Max=\" + 32;\n}\n\nelse if (New_MaxChargeCurrent === MaxChargeCurrent_Planned) {\n    flow.set('EVcharger_Mode',              undefined);\n    flow.set('EVcharger_MaxChargeCurrent',  undefined);\n\n    // Planned, 6A ==> If no schedule active, nothing happens\n    //             ==> If a schedule is active, charging wil start at a moderate 6A\n    //             ==> Max current will be set later in a next cycle\n    context.set('EVcharger_Mode',               EVcharger_Mode_Planned);\n    context.set('EVcharger_MaxChargeCurrent',   MaxChargeCurrent_Min);\n\n    msgMode_1       = { payload: EVcharger_Mode_Planned     };\n    msgStartStop_2  = null;\n    msgMax_3        = { payload: MaxChargeCurrent_Min       };\n    msgCurrent_4    = null;\n    NodeStatus      = \"1:Plan,Max=\" + MaxChargeCurrent_Min;\n}\n\nelse if (New_MaxChargeCurrent === MaxChargeCurrent_Now) {\n    flow.set('EVcharger_Mode',              undefined);\n    flow.set('EVcharger_StartStop',         undefined);\n    flow.set('EVcharger_MaxChargeCurrent',  undefined);\n\n    // Manual, started, 6A  ==> Charging wil start at a moderate 6A\n    //                      ==> Max current will be set later in a next cycle\n    context.set('EVcharger_Mode',               EVcharger_Mode_Manual);\n    context.set('EVcharger_StartStop',          EVcharger_StartStop_Started);\n    context.set('EVcharger_MaxChargeCurrent',   MaxChargeCurrent_Min);\n\n    msgMode_1       = { payload: EVcharger_Mode_Manual          };\n    msgStartStop_2  = { payload: EVcharger_StartStop_Started    };\n    msgMax_3        = { payload: MaxChargeCurrent_Min           };\n    msgCurrent_4    = { payload: MaxChargeCurrent_Min           };\n    NodeStatus      = \"2:Man/Strt,Max&Ch=\" + MaxChargeCurrent_Min;\n}\n\nelse {\n    flow.set('EVcharger_MaxChargeCurrent', undefined);\n\n    //                        ==> The maximal charge current will be set\n    context.set('EVcharger_MaxChargeCurrent', New_MaxChargeCurrent);\n\n    msgMode_1       = null;\n    msgStartStop_2  = null;\n    msgMax_3        = { payload: New_MaxChargeCurrent };\n    msgCurrent_4    = { payload: New_MaxChargeCurrent };\n    NodeStatus      = \"Max&Ch=\" + New_MaxChargeCurrent;\n}\n\n// -----------------------------------------------------------------------------\n// NodeStatus\n// -----------------------------------------------------------------------------\nif (NodeStatus !== null) {\n    const NodeStatusArray = context.get(\"NodeStatusArray\");\n    NodeStatusArray.push('[' + NodeStatus + ']');\n    if (NodeStatusArray.length > 5) NodeStatusArray.shift();\n    context.set(\"NodeStatusArray\", NodeStatusArray);\n    \n    node.status({\n        fill: \"blue\",\n        shape: \"ring\",\n        text: NodeStatusArray.join(\"\")\n    });\n}\n// -----------------------------------------------------------------------------\n// Return\n// -----------------------------------------------------------------------------\nreturn [msgMode_1, msgStartStop_2, msgMax_3, msgCurrent_4];\n",
+        "outputs": 4,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\n\n// Flow variabelen (as set by the VictronNodes)\nflow.set('EVcharger_MaxChargeCurrent',      undefined);\nflow.set('EVcharger_Mode',                  undefined);\nflow.set('EVcharger_StartStop',             undefined);\nflow.set('EVcharger_Status',                undefined)\n\n// Node variabelen; the values we expect (and have set through the Victron controls)\ncontext.set('EVcharger_Mode',               undefined);\ncontext.set('EVcharger_StartStop',          undefined);\ncontext.set('EVcharger_MaxChargeCurrent',   undefined);\n\n// Node variables; the previously known switch-values\ncontext.set('LoadBalancing',                1);\ncontext.set('ChargeNow',                    0);\ncontext.set('ChargeFast',                   0);\n\ncontext.set('NodeStatusArray',              []);\n",
+        "finalize": "",
+        "libs": [],
+        "x": 820,
+        "y": 1580,
+        "wires": [
+            [
+                "905f9b62951fd015"
+            ],
+            [
+                "ee970a87c6597dd7"
+            ],
+            [
+                "317b70294aa357f5"
+            ],
+            [
+                "e8a2e317f6044dd5"
+            ]
+        ]
+    },
+    {
+        "id": "c1e0eb49f04fe91e",
+        "type": "victron-input-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "outputs": 1,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/Mode",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/Mode",
+            "type": "enum",
+            "name": "Mode",
+            "enum": {
+                "0": "Manual",
+                "1": "Auto",
+                "2": "Schedule"
+            },
+            "mode": "both"
+        },
+        "name": "EVcharger_Mode",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "",
+        "outputFalse": "",
+        "debounce": "",
+        "x": 140,
+        "y": 1680,
+        "wires": [
+            [
+                "a9048c2a18681edf"
+            ]
+        ]
+    },
+    {
+        "id": "72f58027d0297e55",
+        "type": "victron-input-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "outputs": 1,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/StartStop",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/StartStop",
+            "type": "enum",
+            "name": "Start/stop charging (manual mode)",
+            "enum": {
+                "0": "Stop",
+                "1": "Start"
+            },
+            "mode": "both"
+        },
+        "name": "EVcharger_StartStop",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "",
+        "outputFalse": "",
+        "debounce": "",
+        "x": 160,
+        "y": 1740,
+        "wires": [
+            [
+                "35a9be14f8e9972e"
+            ]
+        ]
+    },
+    {
+        "id": "a9048c2a18681edf",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "flow",
+        "func": "flow.set('EVcharger_Mode', msg.payload)\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('EVchargetMode', undefined)",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 1680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "35a9be14f8e9972e",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "flow",
+        "func": "// node.warn('EVcharger_StartStop flow=' + msg.payload);\nflow.set('EVcharger_StartStop', msg.payload)\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('EVcharger_StartStop', undefined)",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 1740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b7bd1526ea58eeec",
+        "type": "victron-input-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "outputs": 1,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/Current",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/Current",
+            "type": "float",
+            "name": "Charge current (A)"
+        },
+        "name": "EVcharger_ChargeCurrent",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 170,
+        "y": 1620,
+        "wires": [
+            [
+                "4d7ac71de0e07f5c"
+            ]
+        ]
+    },
+    {
+        "id": "4d7ac71de0e07f5c",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "flow",
+        "func": "flow.set('EVcharger_ChargeCurrent', msg.payload)\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('EVcharger_ChargeCurrent', undefined)",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 1620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b18c1791c04f37f8",
+        "type": "victron-input-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "outputs": 1,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/MaxCurrent",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/MaxCurrent",
+            "type": "float",
+            "name": "Maximum charge current (A)",
+            "mode": "both"
+        },
+        "name": "EVcharger_MaxChargeCurrent",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 190,
+        "y": 1800,
+        "wires": [
+            [
+                "69a4b78e851279cd"
+            ]
+        ]
+    },
+    {
+        "id": "69a4b78e851279cd",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "flow",
+        "func": "flow.set('EVcharger_MaxChargeCurrent', msg.payload)\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('EVcharger_MaxChargeCurrent', undefined)",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 1800,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "94b97f4df09603df",
+        "type": "victron-input-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "outputs": 1,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/Status",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/Status",
+            "type": "enum",
+            "name": "Status",
+            "enum": {
+                "0": "Disconnected",
+                "1": "Connected",
+                "2": "Charging",
+                "3": "Charged",
+                "4": "Waiting for sun",
+                "5": "Waiting for RFID",
+                "6": "Waiting for start",
+                "7": "Low SOC",
+                "8": "Ground test error",
+                "9": "Welded contacts test error",
+                "10": "CP input test error (shorted)",
+                "11": "Residual current detected",
+                "12": "Undervoltage detected",
+                "13": "Overvoltage detected",
+                "14": "Overheating detected",
+                "15": "Reserved",
+                "16": "Reserved",
+                "17": "Reserved",
+                "18": "Reserved",
+                "19": "Reserved",
+                "20": "Charging limit",
+                "21": "Start charging",
+                "22": "Switching to 3 phase",
+                "23": "Switching to 1 phase",
+                "24": "Stop charging"
+            }
+        },
+        "name": "EVcharger_Status",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 150,
+        "y": 1540,
+        "wires": [
+            [
+                "b0d1bd88c2d09b8d",
+                "45b2fc10067f501d"
+            ]
+        ]
+    },
+    {
+        "id": "b0d1bd88c2d09b8d",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "flow",
+        "func": "flow.set('EVcharger_Status', msg.payload)\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('EVcharger_ChargeCurrent', undefined)",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 1540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e3cfb180a0055dfb",
+        "type": "victron-output-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "ef327f399e183450",
+        "outputs": 0,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/SetCurrent",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/SetCurrent",
+            "type": "float",
+            "name": "Set charge current (manual mode) (A)",
+            "mode": "both"
+        },
+        "name": "EVchargerManualCurrent",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1Operator": ">",
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "condition2Enabled": false,
+        "condition2Service": "",
+        "condition2Path": "",
+        "condition2Operator": ">",
+        "logicOperator": "AND",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "outputOnChange": false,
+        "debounce": 2000,
+        "x": 1550,
+        "y": 1740,
+        "wires": []
+    },
+    {
+        "id": "516b594a67da9985",
+        "type": "ui-button",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "group": "6d9a1e6ea3b72310",
+        "name": "",
+        "label": "Load balancing",
+        "order": 1,
+        "width": "1",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 120,
+        "y": 100,
+        "wires": [
+            [
+                "5b822c04151bc837"
+            ]
+        ]
+    },
+    {
+        "id": "5b822c04151bc837",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "flow",
+        "func": "flow.set('LoadBalancing', 1 - flow.get('LoadBalancing'));\nmsg.topic = 'LoadBalancing'\nmsg.payload = flow.get('LoadBalancing');\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('LoadBalancing', 1)",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 100,
+        "wires": [
+            [
+                "d35b0c7da5892c98"
+            ]
+        ]
+    },
+    {
+        "id": "067dbf4b3675a8a8",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "flow",
+        "func": "flow.set('ChargeNow', 1 - flow.get('ChargeNow'));\n\nif (flow.get('ChargeNow') && flow.get('EVcharger_Status') == 0) {\n    node.warn('ChargeNow kan niet; EV is disconnected');\n    flow.set('ChargeNow', 0);\n}\nmsg = {};\nmsg.topic = 'ChargeNow'\nmsg.payload = flow.get('ChargeNow');\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('ChargeNow', 0)",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 220,
+        "wires": [
+            [
+                "cbddfaeccf438a09",
+                "c045ba8bba68512f"
+            ]
+        ]
+    },
+    {
+        "id": "785aad5730b084c2",
+        "type": "ui-button",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "group": "6d9a1e6ea3b72310",
+        "name": "",
+        "label": "ChargeNow",
+        "order": 3,
+        "width": "1",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 110,
+        "y": 220,
+        "wires": [
+            [
+                "067dbf4b3675a8a8"
+            ]
+        ]
+    },
+    {
+        "id": "abf0012fbb4ebf3d",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "flow",
+        "func": "flow.set('ChargeFast', 1 - flow.get('ChargeFast'));\nmsg = {};\nmsg.topic = 'ChargeFast'\nmsg.payload = flow.get('ChargeFast');\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\nflow.set('ChargeFast', 0)",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 300,
+        "wires": [
+            [
+                "aeb06575af91fa07",
+                "5ede97be17690a08"
+            ]
+        ]
+    },
+    {
+        "id": "11ed0151eca6274e",
+        "type": "ui-button",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "group": "6d9a1e6ea3b72310",
+        "name": "",
+        "label": "ChargeFast",
+        "order": 5,
+        "width": "1",
+        "height": "1",
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 110,
+        "y": 300,
+        "wires": [
+            [
+                "abf0012fbb4ebf3d"
+            ]
+        ]
+    },
+    {
+        "id": "d35b0c7da5892c98",
+        "type": "ui-switch",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "Load balancing",
+        "label": ".",
+        "group": "6d9a1e6ea3b72310",
+        "order": 2,
+        "width": "1",
+        "height": "1",
+        "passthru": false,
+        "decouple": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-left-swapped",
+        "clickableArea": "none",
+        "onvalue": "1",
+        "onvalueType": "num",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "0",
+        "offvalueType": "num",
+        "officon": "",
+        "offcolor": "",
+        "x": 540,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "cbddfaeccf438a09",
+        "type": "ui-switch",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "ChargeNow",
+        "label": ".",
+        "group": "6d9a1e6ea3b72310",
+        "order": 4,
+        "width": "1",
+        "height": "1",
+        "passthru": false,
+        "decouple": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-left-swapped",
+        "clickableArea": "none",
+        "onvalue": "1",
+        "onvalueType": "num",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "0",
+        "offvalueType": "num",
+        "officon": "",
+        "offcolor": "",
+        "x": 530,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "aeb06575af91fa07",
+        "type": "ui-switch",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "ChargeFast",
+        "label": ".",
+        "group": "6d9a1e6ea3b72310",
+        "order": 6,
+        "width": "1",
+        "height": "1",
+        "passthru": false,
+        "decouple": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "className": "",
+        "layout": "row-left-swapped",
+        "clickableArea": "none",
+        "onvalue": "1",
+        "onvalueType": "num",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "0",
+        "offvalueType": "num",
+        "officon": "",
+        "offcolor": "",
+        "x": 530,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "63b02610866ce610",
+        "type": "inject",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "Set at flow start",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 340,
+        "y": 60,
+        "wires": [
+            [
+                "d35b0c7da5892c98"
+            ]
+        ]
+    },
+    {
+        "id": "6537ee0eafe622e5",
+        "type": "victron-input-evcharger",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "outputs": 1,
+        "service": "com.victronenergy.evcharger/40",
+        "path": "/MaxCurrent",
+        "serviceObj": {
+            "service": "com.victronenergy.evcharger/40",
+            "name": "Victron EV Charger",
+            "communityTag": "evcharger"
+        },
+        "pathObj": {
+            "path": "/MaxCurrent",
+            "type": "float",
+            "name": "Maximum charge current (A)",
+            "mode": "both"
+        },
+        "name": "EVcharger_MaxChargeCurrent r0",
+        "onlyChanges": false,
+        "roundValues": "0",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 170,
+        "y": 1100,
+        "wires": [
+            [
+                "9717e8e282e427b0"
+            ]
+        ]
+    },
+    {
+        "id": "2761621a1d081eb5",
+        "type": "inject",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "Reset at 7:00",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "00 07 * * *",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 140,
+        "y": 260,
+        "wires": [
+            [
+                "fee58aa4f8d0d4e8"
+            ]
+        ]
+    },
+    {
+        "id": "bb3a30989f970c7b",
+        "type": "comment",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "Move2deploy:-)",
+        "info": "",
+        "x": 120,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "56c0d9580d072b62",
+        "type": "delay",
+        "z": "8deee5e1d7239e8f",
+        "g": "ef327f399e183450",
+        "name": "Delay 2s",
+        "pauseType": "delay",
+        "timeout": "2",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 1500,
+        "y": 1680,
+        "wires": [
+            [
+                "e3cfb180a0055dfb"
+            ]
+        ]
+    },
+    {
+        "id": "fee58aa4f8d0d4e8",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "flow",
+        "func": "flow.set('ChargeNow',  0);\nflow.set('ChargeFast', 0);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 260,
+        "wires": [
+            [
+                "cbddfaeccf438a09",
+                "c045ba8bba68512f",
+                "aeb06575af91fa07",
+                "5ede97be17690a08"
+            ]
+        ]
+    },
+    {
+        "id": "45b2fc10067f501d",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "Not charging",
+        "func": "const EVcharger_Status_Charging          = 2\nconst EVcharger_Status_Charged           = 3\nconst EVcharger_Status_StartCharging     = 21       // Charging starts, after that 2\n\n\n// When fully charged, EVcharger_ChargeCurrent event is not provided!\n// To circumvent other situations, return 0 when not charging\nif (msg.payload == EVcharger_Status_Charging || msg.payload == EVcharger_Status_StartCharging) {\n    msg = null\n} else {\n    msg.payload = 0;\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 310,
+        "y": 1580,
+        "wires": [
+            [
+                "4d7ac71de0e07f5c",
+                "87af14596757ad35"
+            ]
+        ]
+    },
+    {
+        "id": "5e6395d2dcde7f36",
+        "type": "ui-dropdown",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "group": "8b7adb3c800bb4fb",
+        "name": "EVcharger_Mode",
+        "label": "Charger mode",
+        "tooltip": "",
+        "order": 6,
+        "width": "2",
+        "height": "1",
+        "passthru": false,
+        "multiple": false,
+        "chips": false,
+        "clearable": false,
+        "options": [
+            {
+                "label": "Manual",
+                "value": 0,
+                "type": "num"
+            },
+            {
+                "label": "Auto",
+                "value": 1,
+                "type": "num"
+            },
+            {
+                "label": "Scheduled",
+                "value": 2,
+                "type": "num"
+            }
+        ],
+        "payload": "",
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "typeIsComboBox": true,
+        "msgTrigger": "onChange",
+        "x": 1450,
+        "y": 820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7dd27ed899751d2e",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "Read only",
+        "func": "// That's strong: this sets the attribute in the node and\n// the setting remains active after deploy!\n// So do not remove, but change to true if needed!\nmsg.enabled=false;\nmsg.payload=null;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1060,
+        "y": 780,
+        "wires": [
+            [
+                "5e6395d2dcde7f36",
+                "c663b01b178f888f",
+                "ff15dab6fad20f51",
+                "1cd9d445c49d0c13"
+            ]
+        ]
+    },
+    {
+        "id": "153004343e89a445",
+        "type": "inject",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "x": 910,
+        "y": 780,
+        "wires": [
+            [
+                "7dd27ed899751d2e"
+            ]
+        ]
+    },
+    {
+        "id": "c663b01b178f888f",
+        "type": "ui-dropdown",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "group": "8b7adb3c800bb4fb",
+        "name": "EVcharger_StartStop",
+        "label": "",
+        "tooltip": "",
+        "order": 7,
+        "width": "2",
+        "height": "1",
+        "passthru": false,
+        "multiple": false,
+        "chips": false,
+        "clearable": false,
+        "options": [
+            {
+                "label": "Stopped",
+                "value": 0,
+                "type": "num"
+            },
+            {
+                "label": "Started",
+                "value": 1,
+                "type": "num"
+            }
+        ],
+        "payload": "",
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "typeIsComboBox": true,
+        "msgTrigger": "onChange",
+        "x": 1460,
+        "y": 880,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ff15dab6fad20f51",
+        "type": "ui-text-input",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "group": "8b7adb3c800bb4fb",
+        "name": "EVchargerPower",
+        "label": "EVchargerPower",
+        "order": 8,
+        "width": "2",
+        "height": "1",
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "text",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 1450,
+        "y": 940,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "87af14596757ad35",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "format",
+        "func": "msg.payload = msg.payload.toLocaleString('nl-NL') + ' Watt';\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1010,
+        "y": 940,
+        "wires": [
+            [
+                "ff15dab6fad20f51"
+            ]
+        ]
+    },
+    {
+        "id": "5e613957b8b98df6",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "format",
+        "func": "msg.payload = msg.payload.toLocaleString('nl-NL') + ' A';\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1010,
+        "y": 1000,
+        "wires": [
+            [
+                "1cd9d445c49d0c13"
+            ]
+        ]
+    },
+    {
+        "id": "1cd9d445c49d0c13",
+        "type": "ui-text-input",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "group": "8b7adb3c800bb4fb",
+        "name": "MaxGridCurrent",
+        "label": "MaxGridCurrent",
+        "order": 4,
+        "width": "2",
+        "height": "1",
+        "topic": "topic",
+        "topicType": "msg",
+        "mode": "text",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "sendOnClear": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "x": 1440,
+        "y": 1000,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "01b8fd118621525e",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "Language texts",
+        "func": "let Language;\nif (msg.topic === 'start') {\n    // Don't change, but initialize user-interface (as defined in OnStart)\n    Language = flow.get(\"Language\");\n} else {\n    Language = msg.payload;\n    flow.set(\"Language\", Language);\n}\n\nconst EVcharger_Mode_1 = {};\nconst EVcharger_StartStop_2 = {};\nconst EVchargerPower_3 = {};\nconst MaxGridCurrent_4 = {};\nconst EVcharger_ChargeCurrent_5 = {};\nconst EVcharger_MaxChargeCurrent_6 = {};\nconst PV_Current_7 = {};\nconst HomeCurrent_8 = {};\nconst Language_9 = {};\nconst EnergyGraph_10 = {};\nconst LoadBalancing_11 = {};\nconst ChargeNow_12 = {};\nconst Chargefast_13 = {};\n\nif (Language === \"nl\") {\n    EVcharger_Mode_1.ui_update              = { label: \"Charger modus\" };\n    EVcharger_StartStop_2.ui_update         = { label: \"Start / stop\" };\n    EVchargerPower_3.ui_update              = { label: \"Laad vermogen\",         units: \"Watt\" };\n    MaxGridCurrent_4.ui_update              = { label: \"Max netstroom\",         units: \"Ampère\" };\n    EVcharger_ChargeCurrent_5.ui_update     = { label: \"EV Laadstroom\",         units: \"Ampère\" };\n    EVcharger_MaxChargeCurrent_6.ui_update  = { label: \"EV Max laadstroom\",     units: \"Ampère\" };\n    PV_Current_7.ui_update                  = { label: \"Zonnestroom\",           units: \"Ampère\" };\n    HomeCurrent_8.ui_update                 = { label: \"Huis stroom\",           units: \"Ampère\" };\n    Language_9.ui_update                    = { label: \"Language:\"};\n    Language_9.payload                      = \"nl\";\n    EnergyGraph_10.ui_update                = { label: \"Energie verloop, afgelopen uur:\"};      // Werkt niet\n    LoadBalancing_11.ui_update              = { label: \"Balanceren:\"};\n    ChargeNow_12.ui_update                  = { label: \"Nu laden:\"};\n    Chargefast_13.ui_update                 = { label: \"Snel laden:\"};\n} else {\n    EVcharger_Mode_1.ui_update              = { label: \"Charger mode\" };\n    EVcharger_StartStop_2.ui_update         = { label: \"Start / stop\" };\n    EVchargerPower_3.ui_update              = { label: \"Charging power\",        units: \"Watt\" };\n    MaxGridCurrent_4.ui_update              = { label: \"Max grid current\",      units: \"Amps\" };\n    EVcharger_ChargeCurrent_5.ui_update     = { label: \"EV Charge current\",     units: \"Amps\" };\n    EVcharger_MaxChargeCurrent_6.ui_update  = { label: \"EV Max charge current\", units: \"Amps\" };\n    PV_Current_7.ui_update                  = { label: \"Solar current\",         units: \"Amps\" };\n    HomeCurrent_8.ui_update                 = { label: \"Home current\",          units: \"Amps\" };\n    Language_9.ui_update                    = { label: \"Language:\"};\n    Language_9.payload                      = \"en\";\n    EnergyGraph_10.ui_update                = { label: \"Energy flow, past hour:\"};              // Does not work\n    LoadBalancing_11.ui_update              = { label: \"Load balancing:\"};\n    ChargeNow_12.ui_update                  = { label: \"Charge now:\"};\n    Chargefast_13.ui_update                 = { label: \"Charge fast:\"};\n}\n\nreturn [EVcharger_Mode_1,\n    EVcharger_StartStop_2,\n    EVchargerPower_3,\n    MaxGridCurrent_4,\n    EVcharger_ChargeCurrent_5,\n    EVcharger_MaxChargeCurrent_6,\n    PV_Current_7,\n    HomeCurrent_8,\n    Language_9,\n    EnergyGraph_10,\n    LoadBalancing_11,\n    ChargeNow_12,\n    Chargefast_13\n];\n",
+        "outputs": 13,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\n\nflow.set(\"Language\", 'nl');\nflow.set(\"TopicLanguage\", 'nl'); // Topic cannot be translated dynamically, because you get a new graph-line\n\n// flow.set(\"Language\", 'en');\n// flow.set(\"TopicLanguage\", 'en'); // Topic cannot be translated dynamically, because you get a new graph-line\n",
+        "finalize": "",
+        "libs": [],
+        "x": 1080,
+        "y": 660,
+        "wires": [
+            [
+                "5e6395d2dcde7f36"
+            ],
+            [
+                "c663b01b178f888f"
+            ],
+            [
+                "ff15dab6fad20f51"
+            ],
+            [
+                "1cd9d445c49d0c13"
+            ],
+            [
+                "c4c6ff8db2b9a630"
+            ],
+            [
+                "08b7d9e157febd5a"
+            ],
+            [
+                "6b9c5737c6920b46"
+            ],
+            [
+                "5db3694cbc92ae8c"
+            ],
+            [
+                "b87d822e91a95774"
+            ],
+            [
+                "23e4a87ac32abf76"
+            ],
+            [
+                "516b594a67da9985"
+            ],
+            [
+                "785aad5730b084c2"
+            ],
+            [
+                "11ed0151eca6274e"
+            ]
+        ]
+    },
+    {
+        "id": "bf5a481007b73bc0",
+        "type": "ui-text",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "group": "8b7adb3c800bb4fb",
+        "order": 3,
+        "width": "1",
+        "height": "1",
+        "name": "Sp1",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1410,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "b87d822e91a95774",
+        "type": "ui-dropdown",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "group": "8b7adb3c800bb4fb",
+        "name": "Language",
+        "label": "Language:",
+        "tooltip": "",
+        "order": 1,
+        "width": "2",
+        "height": "1",
+        "passthru": false,
+        "multiple": false,
+        "chips": false,
+        "clearable": false,
+        "options": [
+            {
+                "label": "Nederlands",
+                "value": "nl",
+                "type": "str"
+            },
+            {
+                "label": "English",
+                "value": "en",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "typeIsComboBox": true,
+        "msgTrigger": "onChange",
+        "x": 1420,
+        "y": 600,
+        "wires": [
+            [
+                "01b8fd118621525e"
+            ]
+        ]
+    },
+    {
+        "id": "bda49c13243c5a37",
+        "type": "inject",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "start",
+        "payload": "go",
+        "payloadType": "str",
+        "x": 920,
+        "y": 660,
+        "wires": [
+            [
+                "01b8fd118621525e"
+            ]
+        ]
+    },
+    {
+        "id": "373a71173655e6b3",
+        "type": "ui-text",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "group": "8b7adb3c800bb4fb",
+        "order": 5,
+        "width": "1",
+        "height": "1",
+        "name": "Sp1",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1410,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "1711804fa28abbf4",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "topic",
+        "func": "msg.topic = \"PV_Current\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 1400,
+        "wires": [
+            [
+                "a8a5cddd594ca72d",
+                "db0f6c0c67620417"
+            ]
+        ]
+    },
+    {
+        "id": "656a2b6277c750ce",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "topic",
+        "func": "msg.topic = \"HomeCurrent\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 1460,
+        "wires": [
+            [
+                "a8a5cddd594ca72d",
+                "5db3694cbc92ae8c",
+                "ff866ead9f63bfc8"
+            ]
+        ]
+    },
+    {
+        "id": "3be445b8e64fee92",
+        "type": "comment",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "No \"Only changes\" here, because discontinues graph",
+        "info": "",
+        "x": 240,
+        "y": 1160,
+        "wires": []
+    },
+    {
+        "id": "17e196593773008e",
+        "type": "ui-text",
+        "z": "8deee5e1d7239e8f",
+        "d": true,
+        "g": "f8df38681ca0647e",
+        "group": "8b7adb3c800bb4fb",
+        "order": 2,
+        "width": "2",
+        "height": "1",
+        "name": "Sp2 Language",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1600,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "24f1170174f1d348",
+        "type": "comment",
+        "z": "8deee5e1d7239e8f",
+        "g": "7da0da7cc695c9ac",
+        "name": "Review these in your configuration",
+        "info": "PV_Current\n----------\nThis node must return the current of your SolarPanel\nSince I have connected my SolarEdge directly, I read\nthe current from that device.\n\nOther configurations may use an energy meter (e.g. ET112).\n\n\nHomecurrent\n-----------\nThis node must provide the energy used by \"Home\",\nwhich may be everything with exception of the EV-charger.\n\nI have connected a dedicated ET112 for this purpose.\n\nOther configurations may calculate the home-usage differently.\n\nAn option is:\n\nHomeCurrent = Multiplus/OutputCurrent (A) - EVcharger/ChargeCurrent.\n\nDo NOT USE:\nHomeCurrent = GridCurrent (A) - EVcharger/ChargeCurrent,\n    because that disregards (dis)charging of the battery.\n",
+        "x": 340,
+        "y": 1360,
+        "wires": []
+    },
+    {
+        "id": "ff866ead9f63bfc8",
+        "type": "join",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "",
+        "mode": "custom",
+        "build": "object",
+        "property": "",
+        "propertyType": "full",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "useparts": false,
+        "accumulate": true,
+        "timeout": "",
+        "count": "4",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 1110,
+        "y": 1220,
+        "wires": [
+            [
+                "c4872817a0e7db36"
+            ]
+        ]
+    },
+    {
+        "id": "c4872817a0e7db36",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "Sequence",
+        "func": "// -----------------------------------------------------------------------------\n// It appears that the sequence of the lines in the legenda is \"random\".\n// Therefore the streams are gathered through a union\n// And then sent in a fixed sequence.\n// -----------------------------------------------------------------------------\n\nconst p = msg.payload;\nconst pv     = Number(p.PV_Current.payload);\nconst home   = Number(p.HomeCurrent.payload);\nconst max    = Number(p.EVcharger_MaxChargeCurrent.payload);\nconst charge = Number(p.EVcharger_ChargeCurrent.payload);\n\nconst Language = flow.get(\"TopicLanguage\");\n\n// -----------------------------------------------------------------------------\n// Avoid a stream of equal messages (which delays the flow!!)\n// But update once a minute (60.000 milli seconds)\n// -----------------------------------------------------------------------------\nconst Inputs=`pv=${pv},home=${home},max=${max},charge=${charge}`;\n\nconst now  = Date.now();\nconst last = context.get('lastMessages');\nconst elapsedMs = now - last;\n\n// -----------------------------------------------------------------------------\n// Node Red function convention:\n// Send one message to output 1         --> [{}]\n// Send one message to output 1,2,3,4   --> [{},{},{},{}]\n// Send a set of messages to output 1   --> [[{},{},{},{}]]\n// -----------------------------------------------------------------------------\nif (Inputs === context.get('Inputs') && elapsedMs < 60000) {\n    return null;\n} else {\n    context.set('Inputs', Inputs);      // The messages we will send now\n    context.set('lastMessages', now);   // The time that we send the messages\n    // node.warn(Inputs);\n    if (Language === 'nl') {\n        return [[\n        { topic: \"Zonnestroom\",         payload: pv },\n        { topic: \"Huis stroom\",         payload: home },\n        { topic: \"EV Max laadstroom\",   payload: max },\n        { topic: \"EV Laadstroom\",       payload: charge }\n        ]]\n    }\n    \n    else if (Language === 'en') {\n        return [[\n        { topic: \"Solar current\",           payload: pv },\n        { topic: \"Home current\",            payload: home },\n        { topic: \"EV Max charge current\",   payload: max },\n        { topic: \"EV Charge current\",       payload: charge }\n        ]]\n    }\n    \n    else return null;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\ncontext.set('Inputs', 'n/a');\ncontext.set('lastMessages', 0);",
+        "finalize": "",
+        "libs": [],
+        "x": 1260,
+        "y": 1220,
+        "wires": [
+            [
+                "23e4a87ac32abf76"
+            ]
+        ]
+    },
+    {
+        "id": "9717e8e282e427b0",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "topic",
+        "func": "msg.topic = \"EVcharger_MaxChargeCurrent\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 1100,
+        "wires": [
+            [
+                "08b7d9e157febd5a",
+                "ff866ead9f63bfc8"
+            ]
+        ]
+    },
+    {
+        "id": "1f2003f56e1733ae",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "f8df38681ca0647e",
+        "name": "topic",
+        "func": "msg.topic = \"EVcharger_ChargeCurrent\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 1040,
+        "wires": [
+            [
+                "c4c6ff8db2b9a630",
+                "ff866ead9f63bfc8"
+            ]
+        ]
+    },
+    {
+        "id": "4a0222071790e6cc",
+        "type": "victron-input-relay",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "outputs": 1,
+        "service": "com.victronenergy.system",
+        "path": "/Relay/0/State",
+        "serviceObj": {
+            "service": "com.victronenergy.system",
+            "name": "Venus system",
+            "communityTag": "relay"
+        },
+        "pathObj": {
+            "path": "/Relay/0/State",
+            "type": "enum",
+            "name": "Venus relay 1 state",
+            "enum": {
+                "0": "Open",
+                "1": "Closed"
+            },
+            "mode": "both"
+        },
+        "name": "R1_ChargeNow",
+        "onlyChanges": true,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 740,
+        "y": 160,
+        "wires": [
+            [
+                "e8fa068459bc183a"
+            ]
+        ]
+    },
+    {
+        "id": "ace1e6d533abbd7e",
+        "type": "victron-input-relay",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "outputs": 1,
+        "service": "com.victronenergy.system",
+        "path": "/Relay/1/State",
+        "serviceObj": {
+            "service": "com.victronenergy.system",
+            "name": "Venus system",
+            "communityTag": "relay"
+        },
+        "pathObj": {
+            "path": "/Relay/1/State",
+            "type": "enum",
+            "name": "Venus relay 2 state",
+            "enum": {
+                "0": "Open",
+                "1": "Closed"
+            },
+            "mode": "both"
+        },
+        "name": "R2_ChargeFast",
+        "onlyChanges": true,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 740,
+        "y": 360,
+        "wires": [
+            [
+                "d4817794d1517034"
+            ]
+        ]
+    },
+    {
+        "id": "c045ba8bba68512f",
+        "type": "victron-output-relay",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "outputs": 0,
+        "service": "com.victronenergy.system",
+        "path": "/Relay/0/State",
+        "serviceObj": {
+            "service": "com.victronenergy.system",
+            "name": "Venus device"
+        },
+        "pathObj": {
+            "path": "/Relay/0/State",
+            "type": "enum",
+            "name": "Venus relay 1 state",
+            "enum": {
+                "0": "Open",
+                "1": "Closed"
+            },
+            "mode": "both",
+            "disabled": false
+        },
+        "name": "R1_ChargeNow",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1Operator": ">",
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "condition2Enabled": false,
+        "condition2Service": "",
+        "condition2Path": "",
+        "condition2Operator": ">",
+        "logicOperator": "AND",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "outputOnChange": false,
+        "debounce": 2000,
+        "x": 540,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "5ede97be17690a08",
+        "type": "victron-output-relay",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "outputs": 0,
+        "service": "com.victronenergy.system",
+        "path": "/Relay/1/State",
+        "serviceObj": {
+            "service": "com.victronenergy.system",
+            "name": "Venus device"
+        },
+        "pathObj": {
+            "path": "/Relay/1/State",
+            "type": "enum",
+            "name": "Venus relay 2 state",
+            "enum": {
+                "0": "Open",
+                "1": "Closed"
+            },
+            "mode": "both"
+        },
+        "name": "R2_ChargeFast",
+        "onlyChanges": false,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1Operator": ">",
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "condition2Enabled": false,
+        "condition2Service": "",
+        "condition2Path": "",
+        "condition2Operator": ">",
+        "logicOperator": "AND",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "outputOnChange": false,
+        "debounce": 2000,
+        "x": 540,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "643caa9fc2d4d152",
+        "type": "comment",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "Cerbo Relay configuration",
+        "info": "In Cerbo GX:\n\nSettings, Integrations, Relays\nBoth relays: Function=Manual, Polarity = Normally Open\n\n\nSettings, Devices, Relays\nrelay1: Name=R1_ChargeNow,  function=Manual\nrelay2: Name=R2_ChargeFast, function=manual\n\nThen use the Relay Node, Relay 1 and Relay 2",
+        "x": 570,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "ee192613a25845d4",
+        "type": "comment",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "Cerbo Digital input configuration",
+        "info": "Cerbo GX\n\nSettings, Integrations, Digital IO\nBoth inputs: Function=Pulse meter\n\nSettings, Devices, Relays:\nTwo devices Setup: Volume=l, Inverted=off, Multiplier=1, Reset=0\n      Device=DI1_ChargeNow and DI2_ChargeFast\n\n\nThen use the Digital Input Node, select DI1_ChargeNow or DI2_ChargeFast\n\nNote that the digital input counts the number of Clicks.\nThe following function receives the events and changes into 0/1 output value for the Flow-variable.\n",
+        "x": 170,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "e8fa068459bc183a",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "R1_ChargeNow check",
+        "func": "if (msg.payload != flow.get('ChargeNow')) {\n    node.warn ('R1_ChargeNow incorrect, set to correct value');\n    msg.payload = flow.get('ChargeNow');\n} else {\n    msg = null;\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 940,
+        "y": 160,
+        "wires": [
+            [
+                "c045ba8bba68512f"
+            ]
+        ]
+    },
+    {
+        "id": "d4817794d1517034",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "R2_ChargeFast check",
+        "func": "if (msg.payload != flow.get('ChargeFast')) {\n    node.warn ('R2_ChargeFast incorrect, set to correct value');\n    msg.payload = flow.get('ChargeFast');\n} else {\n    msg = null;\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 940,
+        "y": 360,
+        "wires": [
+            [
+                "5ede97be17690a08"
+            ]
+        ]
+    },
+    {
+        "id": "7a226d56b3c6b137",
+        "type": "victron-input-digitalinput",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "outputs": 1,
+        "service": "com.victronenergy.pulsemeter/1",
+        "path": "/Aggregate",
+        "serviceObj": {
+            "service": "com.victronenergy.pulsemeter/1",
+            "name": "DI1_ChargeNow",
+            "communityTag": "digitalinput"
+        },
+        "pathObj": {
+            "path": "/Aggregate",
+            "type": "float",
+            "name": "Pulse meter aggregate"
+        },
+        "name": "D1_ChargeNow",
+        "onlyChanges": true,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 120,
+        "y": 160,
+        "wires": [
+            [
+                "067dbf4b3675a8a8"
+            ]
+        ]
+    },
+    {
+        "id": "60a31a50a2c1d532",
+        "type": "victron-input-digitalinput",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "outputs": 1,
+        "service": "com.victronenergy.pulsemeter/2",
+        "path": "/Aggregate",
+        "serviceObj": {
+            "service": "com.victronenergy.pulsemeter/2",
+            "name": "DI2_ChargeFast",
+            "communityTag": "digitalinput"
+        },
+        "pathObj": {
+            "path": "/Aggregate",
+            "type": "float",
+            "name": "Pulse meter aggregate"
+        },
+        "name": "DI2_ChargeFast",
+        "onlyChanges": true,
+        "roundValues": "no",
+        "rateLimit": 0,
+        "conditionalMode": false,
+        "condition1HysteresisEnabled": false,
+        "condition1HysteresisThreshold": "",
+        "outputTrue": "true",
+        "outputFalse": "false",
+        "debounce": "2000",
+        "x": 120,
+        "y": 360,
+        "wires": [
+            [
+                "abf0012fbb4ebf3d"
+            ]
+        ]
+    },
+    {
+        "id": "905f9b62951fd015",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "06ca97892366c686",
+        "name": "Mode",
+        "func": "node.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: String(msg.payload)\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1230,
+        "y": 1500,
+        "wires": [
+            [
+                "a7b15e4746b8e465"
+            ]
+        ]
+    },
+    {
+        "id": "ee970a87c6597dd7",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "06ca97892366c686",
+        "name": "StartStop",
+        "func": "node.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: String(msg.payload)\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1240,
+        "y": 1560,
+        "wires": [
+            [
+                "14a80167093bc345"
+            ]
+        ]
+    },
+    {
+        "id": "317b70294aa357f5",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "06ca97892366c686",
+        "name": "MaxCurrent",
+        "func": "node.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: String(msg.payload)\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1250,
+        "y": 1620,
+        "wires": [
+            [
+                "d672bd743fbbdf38"
+            ]
+        ]
+    },
+    {
+        "id": "e8a2e317f6044dd5",
+        "type": "function",
+        "z": "8deee5e1d7239e8f",
+        "g": "06ca97892366c686",
+        "name": "ChargeCurrent",
+        "func": "node.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: String(msg.payload)\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1260,
+        "y": 1680,
+        "wires": [
+            [
+                "56c0d9580d072b62"
+            ]
+        ]
+    },
+    {
+        "id": "ac368e7df1c07d42",
+        "type": "comment",
+        "z": "8deee5e1d7239e8f",
+        "g": "3c91c6bc96f75c08",
+        "name": "ChargeNow / ChargeFast initial behaviour",
+        "info": "ChargeNow and ChargeFast are initially set to 0 in the EVcharger_MaxChargeCurrent node (startup code).\n\nIf (one of) the relays was closed at flow-startup, a message is given and the relay is opened.\n\nSo we do not start with the initial state of the relay.\nBy Design.",
+        "x": 820,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "8b7adb3c800bb4fb",
+        "type": "ui-group",
+        "name": "Actuele waarden",
+        "page": "5added80dbe85c4b",
+        "width": "12",
+        "height": "4",
+        "order": 2,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "ae7759dbca1afb3a",
+        "type": "ui-group",
+        "name": "Historisch overzicht",
+        "page": "5added80dbe85c4b",
+        "width": "12",
+        "height": "8",
+        "order": 3,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "6d9a1e6ea3b72310",
+        "type": "ui-group",
+        "name": "Besturing",
+        "page": "5added80dbe85c4b",
+        "width": "6",
+        "height": 1,
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "5added80dbe85c4b",
+        "type": "ui-page",
+        "name": "EV Dynamic Load Balancer",
+        "ui": "574cbcd19e1375b5",
+        "path": "/EVdynamicLoadBalancer",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "e9cacdeb96cb7651",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 1,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "574cbcd19e1375b5",
+        "type": "ui-base",
+        "name": "Tulipano dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "dashpage",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "e9cacdeb96cb7651",
+        "type": "ui-theme",
+        "name": "Victron Dark",
+        "colors": {
+            "surface": "#172536",
+            "primary": "#2476b9",
+            "bgPage": "#172536",
+            "groupBg": "#24394d",
+            "groupOutline": "#2476b9"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "e8743d111b519e7c",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@victronenergy/node-red-contrib-victron": "1.7.27",
+            "@flowfuse/node-red-dashboard": "1.36.1"
+        }
+    }
+]
