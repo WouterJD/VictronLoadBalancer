@@ -66,7 +66,7 @@ Copyright (c) 2020...2026 [Wouter Dubbeldam](https://github.com/WouterJD). Pleas
 # Sponsor
 [![Custom badge](https://github.com/WouterJD/FortiusANT/blob/master/pythoncode/sponsor36.bmp)](https://github.com/sponsors/WouterJD)
 
-If you like to use the LoadBalancer; please leave a note on the [put yourself on the FortiusAnt map](https://github.com/WouterJD/FortiusANT/issues/14) page; thereby a sponsorship would be another great acknowledgement! Questions, problems and suggestions can be reported as an issue on github.
+If you like to use the LoadBalancer; please leave a note on the [put yourself on the LoadBalancer map](https://github.com/WouterJD/VictronLoadBalancer/issues/2) page; thereby a sponsorship would be another great acknowledgement! Questions, problems and suggestions can be reported as an issue on github.
 
 
 Of course, some dedicated cabling must be created to realize the functionality.
