@@ -51,7 +51,7 @@ I used these buttons: https://www.amazon.nl/-/en/dp/B07RXVQ5GJ
 
 GPLv3
 
-Copyright (c) 2020...2023 [Wouter Dubbeldam](https://github.com/WouterJD). Please have a look at the [LICENSE](LICENSE) for more details.
+Copyright (c) 2020...2026 [Wouter Dubbeldam](https://github.com/WouterJD). Please have a look at the [LICENSE](LICENSE) for more details.
 
 # Sponsor
 [![Custom badge](https://github.com/WouterJD/FortiusANT/blob/master/pythoncode/sponsor36.bmp)](https://github.com/sponsors/WouterJD)
