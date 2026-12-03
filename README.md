@@ -3,11 +3,21 @@ Victron EV Charger Load balancer (1 fase)
 
 Victron has a nice charger for Electric Vehicles; straight forward and affordable, but there is no load-balancing feature.
 
-Usage:
+## Usage:
+
 The load balancer regulates the power-consumption of the EV charger, usually during the scheduled intervals and with a maximum of 20A.
+
 On request, the charging is started immediatly.
+
 On request, the power is elevated to 32A (the maximum of the EV charger).
+
 Both requests are reset at 7:00 in the morning.
+
+## Questions/issues:
+
+Please raise an issue with your question, problem or suggestion.
+
+# Detailed description
 
 ## Requirements
 My load balancer fulfills the following requirements:
