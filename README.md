@@ -1,5 +1,5 @@
 # VictronLoadBalancer
-Victron EV Charger Load balancer (1 fase)
+Victron EV Charger Load balancer (single phase)
 
 Victron has a nice charger for Electric Vehicles; straight forward and affordable, but there is no load-balancing feature.
 
