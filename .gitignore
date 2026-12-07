@@ -1,0 +1,12 @@
+# The code of a node is only present to check javascript syntax, so we don't need to include it in the package.
+*.js
+
+# The following files are not needed in the package, they are only because of the development environment.
+.vscode
+node_modules
+eslint.config.mjs
+package-lock.json
+package.json
+
+# Comment file
+eslint_install.txt
